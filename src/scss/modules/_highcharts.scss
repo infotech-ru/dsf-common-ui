@@ -233,8 +233,8 @@
   }
   &-data-label text,
   text.highcharts-data-label {
-    fill: var(--chart-grey4);
-    font-size: var(--fontSize-dataLabelText, 11px);
+    fill: var(--dataLabelText_color, var(--chart-grey4));
+    font-size: var(--dataLabelText_fontSize, 11px);
   }
   &-data-label-connector {
     fill: none;
