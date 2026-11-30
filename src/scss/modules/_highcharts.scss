@@ -234,7 +234,7 @@
   &-data-label text,
   text.highcharts-data-label {
     fill: var(--chart-grey4);
-    font-size: 11px;
+    font-size: var(--fontSize-dataLabelText, 11px);
   }
   &-data-label-connector {
     fill: none;
