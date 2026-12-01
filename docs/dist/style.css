@@ -8808,7 +8808,7 @@ input[type=checkbox][disabled] {
   align-items: center;
   display: inline-flex;
   line-height: 1.5rem;
-  min-height: 1.75rem;
+  min-height: var(--checkboxItem-height, 1.75rem);
   position: relative;
 }
 .checkbox-item__medium {
@@ -11205,7 +11205,7 @@ a.btn.disabled, fieldset[disabled] a.btn {
   border-top-width: 1px;
   border-bottom-width: 1px;
   display: inline-flex;
-  height: 1.75rem;
+  height: var(--btnIconForm-height, 1.75rem);
   line-height: 1.625rem;
 }
 .btn-icon__large {
@@ -13032,6 +13032,8 @@ textarea.form-control {
   --formsFree-controlLabelActive-lineHeight: 0.875rem;
   --formsFree-controlLabelActive-pl: 0.875rem;
   --formsFree-controlLabelActive-top: 0.4375rem;
+  --checkboxItem-height: 3rem;
+  --btnIconForm-height: 3rem;
   --formGroup-pt: 0;
   --formGroup-mb: var(--formGroup-mb, 1.5625rem);
 }
@@ -14450,6 +14452,8 @@ select.selectpicker {
   --formsFree-controlLabelActive-lineHeight: 0.875rem;
   --formsFree-controlLabelActive-pl: 0.875rem;
   --formsFree-controlLabelActive-top: 0.4375rem;
+  --checkboxItem-height: 3rem;
+  --btnIconForm-height: 3rem;
   --formGroup-pt: 0;
   --formGroup-mb: var(--formGroup-mb, 1.5625rem);
 }

@@ -36,7 +36,7 @@ input[type=checkbox] {
     align-items: center;
     display: inline-flex;
     line-height: fonts.rem(val.lineHeight(checkbox));
-    min-height: fonts.rem(val.formsSizes(formElem_height));
+    min-height: var(--checkboxItem-height, #{fonts.rem(val.formsSizes(formElem_height))});
     position: relative;
     &__medium{
         --checkbox-borderRadius: #{fonts.rem(val.checkboxSizes(checkboxItemMedium_borderRadius))};

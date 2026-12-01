@@ -535,7 +535,7 @@ a.btn {
         border-top-width: #{val.formsSizes(formElem_borderSize)}px;
         border-bottom-width: #{val.formsSizes(formElem_borderSize)}px;
         display: inline-flex;
-        height: fonts.rem(val.formsSizes(formElem_height));
+        height: var(--btnIconForm-height, #{fonts.rem(val.formsSizes(formElem_height))});
         line-height: fonts.rem(val.formsSizes(formElem_height) - (val.formsSizes(formElem_borderSize) * 2));
     }
 
