@@ -990,6 +990,13 @@ $brand-nav: map.merge((
   navCards-active_svg:                    map.get($brand-colors, _light-blue),
 ), emptymap.$brand-nav) !default;
 
+$brand-noUi: map.merge((
+    handle_bgc:                           map.get($brand-colors, _white),
+    handle_border:                        map.get($brand-colors, _light-blue),
+    target_bgc:                           map.get($brand-colors, _grey2),
+    target-active_bgc:                    map.get($brand-colors, _light-blue),
+), emptymap.$brand-noUi) !default;
+
 $brand-pagination: map.merge((
   pagination_bgc:                         map.get($brand-colors, _transparent),
   pagination-active_bgc:                  map.get($brand-colors, _light-blue3),

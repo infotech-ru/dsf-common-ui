@@ -147,6 +147,16 @@ $modal-sizes: (
   modal_paddingY:                  baseValue.$base-padding,
 )!default;
 
+$noUi-sizes:(
+  handle_borderRadius:             100,
+  handle_borderWidth:              2,
+  handleHoriz_height:              24,
+  handleHoriz_width:               32,
+  target_height:                   6,
+  target_borderRadius:             baseValue.$base-radius,
+
+)!default;
+
 $popover-sizes: (
   popoverArrow_width:              6,
   popoverArrow_height:             6,

@@ -11,14 +11,11 @@
 @use '../variables/var-sizes' as sizes;
 @use '../variables/var-zindex' as zindex; 
 
-@function brandColors($keys...) {
-  @return maps.val(colors.$brand-colors, $keys...);
+@function alertsSizes($keys...) {
+  @return maps.val(sizes.$alert-sizes, $keys...);
 }
-@function brandHover($keys...) {
-  @return maps.val(colors.$brand-hover, $keys...);
-}
-@function brandNameColors($keys...) {
-  @return maps.val(colors.$brand-namecolors, $keys...);
+@function brandAlert($keys...) {
+  @return maps.val(colors.$brand-alert, $keys...);
 }
 @function brandBtn($keys...) {
   @return maps.val(colors.$brand-btn, $keys...);
@@ -29,74 +26,17 @@
 @function brandBtnDownload($keys...) {
   @return maps.val(colors.$brand-btn-download, $keys...);
 }
-@function brandLabel($keys...) {
-  @return maps.val(colors.$brand-label, $keys...);
-}
-@function brandAlert($keys...) {
-  @return maps.val(colors.$brand-alert, $keys...);
-}
-@function brandHeader($keys...) {
-  @return maps.val(colors.$brand-header, $keys...);
-}
-@function brandTable($keys...) {
-  @return maps.val(colors.$brand-table, $keys...);
-}
-@function brandPalette($keys...) {
-  @return maps.val(colors.$brand-palette, $keys...);
-}
 @function brandCheckbox($keys...) {
   @return maps.val(colors.$brand-checkbox, $keys...);
-}
-@function brandForms($keys...) {
-  @return maps.val(colors.$brand-forms, $keys...);
-}
-@function brandCommentBlock($keys...) {
-  @return maps.val(colors.$brand-commentBlock, $keys...);
 }
 @function brandCollapseHeader($keys...) {
   @return maps.val(colors.$brand-collapseHeader, $keys...);
 }
-@function brandModal($keys...) {
-  @return maps.val(colors.$brand-modal, $keys...);
+@function brandColors($keys...) {
+  @return maps.val(colors.$brand-colors, $keys...);
 }
-@function brandFormState($keys...) {
-  @return maps.val(colors.$brand-formState, $keys...);
-}
-@function brandDropdown($keys...) {
-  @return maps.val(colors.$brand-dropdown, $keys...);
-}
-@function brandPagination($keys...) {
-  @return maps.val(colors.$brand-pagination, $keys...);
-}
-@function brandTooltip($keys...) {
-  @return maps.val(colors.$brand-tooltip, $keys...);
-}
-@function brandPopover($keys...) {
-  @return maps.val(colors.$brand-popover, $keys...);
-}
-@function brandRadioItem($keys...) {
-  @return maps.val(colors.$brand-radioItem, $keys...);
-}
-@function brandStages($keys...) {
-  @return maps.val(colors.$brand-stages, $keys...);
-}
-@function brandToast($keys...) {
-  @return maps.val(colors.$brand-toast, $keys...);
-}
-@function brandNav($keys...) {
-  @return maps.val(colors.$brand-nav, $keys...);
-}
-@function brandToggleCheck($keys...) {
-  @return maps.val(colors.$brand-toggleCheck, $keys...);
-}
-@function brandUnityBlock($keys...) {
-  @return maps.val(colors.$brand-unityBlock, $keys...);
-}
-@function brandMenu($keys...) {
-  @return maps.val(colors.$brand-menu, $keys...);
-}
-@function brandProgress($keys...) {
-  @return maps.val(colors.$brand-progress, $keys...);
+@function brandCommentBlock($keys...) {
+  @return maps.val(colors.$brand-commentBlock, $keys...);
 }
 @function brandCursor($keys...) {
   @return maps.val(cursor.$brandCursor, $keys...);
@@ -104,8 +44,89 @@
 @function brandDataImage($keys...) {
   @return maps.val(dataimages.$brandDataImage, $keys...);
 }
+@function brandDropdown($keys...) {
+  @return maps.val(colors.$brand-dropdown, $keys...);
+}
+@function brandHeader($keys...) {
+  @return maps.val(colors.$brand-header, $keys...);
+}
+@function brandHover($keys...) {
+  @return maps.val(colors.$brand-hover, $keys...);
+}
+@function brandForms($keys...) {
+  @return maps.val(colors.$brand-forms, $keys...);
+}
+@function brandFormState($keys...) {
+  @return maps.val(colors.$brand-formState, $keys...);
+}
+@function brandLabel($keys...) {
+  @return maps.val(colors.$brand-label, $keys...);
+}
+@function brandMenu($keys...) {
+  @return maps.val(colors.$brand-menu, $keys...);
+}
+@function brandModal($keys...) {
+  @return maps.val(colors.$brand-modal, $keys...);
+}
+@function brandNameColors($keys...) {
+  @return maps.val(colors.$brand-namecolors, $keys...);
+}
+@function brandNav($keys...) {
+  @return maps.val(colors.$brand-nav, $keys...);
+}
+@function brandNoUi($keys...) {
+  @return maps.val(colors.$brand-noUi, $keys...);
+}
+@function brandPagination($keys...) {
+  @return maps.val(colors.$brand-pagination, $keys...);
+}
+@function brandPalette($keys...) {
+  @return maps.val(colors.$brand-palette, $keys...);
+}
+@function brandPopover($keys...) {
+  @return maps.val(colors.$brand-popover, $keys...);
+}
+@function brandProgress($keys...) {
+  @return maps.val(colors.$brand-progress, $keys...);
+}
+@function brandRadioItem($keys...) {
+  @return maps.val(colors.$brand-radioItem, $keys...);
+}
+@function brandSizes($keys...) {
+  @return maps.val(sizes.$brand-sizes, $keys...);
+}
 @function fontSizesBase($keys...) {
   @return maps.val(fonts.$fontSizesBase, $keys...);
+}
+@function brandStages($keys...) {
+  @return maps.val(colors.$brand-stages, $keys...);
+}
+@function brandTable($keys...) {
+  @return maps.val(colors.$brand-table, $keys...);
+}
+@function brandTooltip($keys...) {
+  @return maps.val(colors.$brand-tooltip, $keys...);
+}
+@function brandToast($keys...) {
+  @return maps.val(colors.$brand-toast, $keys...);
+}
+@function brandToggleCheck($keys...) {
+  @return maps.val(colors.$brand-toggleCheck, $keys...);
+}
+@function brandUnityBlock($keys...) {
+  @return maps.val(colors.$brand-unityBlock, $keys...);
+}
+@function btnSizes($keys...) {
+  @return maps.val(sizes.$btn-sizes, $keys...);
+}
+@function carouselSizes($keys...) {
+  @return maps.val(sizes.$carousel-sizes, $keys...);
+}
+@function contentSizes($keys...) {
+  @return maps.val(sizes.$content-sizes, $keys...);
+}
+@function checkboxSizes($keys...) {
+  @return maps.val(sizes.$checkbox-sizes, $keys...);
 }
 @function fontSizes($keys...) {
   @return maps.val(fonts.$fontSizes, $keys...);
@@ -113,68 +134,53 @@
 @function fontWeight($keys...) {
   @return maps.val(fonts.$fontWeight, $keys...);
 }
-@function textTransform($keys...) {
-  @return maps.val(fonts.$textTransform, $keys...);
-}
-@function lineHeight($keys...) {
-  @return maps.val(lineheights.$lineHeight, $keys...);
-}
-@function brandSizes($keys...) {
-  @return maps.val(sizes.$brand-sizes, $keys...);
-}
-@function contentSizes($keys...) {
-  @return maps.val(sizes.$content-sizes, $keys...);
-}
-@function tooltipSizes($keys...) {
-  @return maps.val(sizes.$tooltip-sizes, $keys...);
-}
-@function popoverSizes($keys...) {
-  @return maps.val(sizes.$popover-sizes, $keys...);
-}
-@function toastSizes($keys...) {
-  @return maps.val(sizes.$toast-sizes, $keys...);
-}
-@function progressSizes($keys...) {
-  @return maps.val(sizes.$progress-sizes, $keys...);
-}
-@function paginationSizes($keys...) {
-  @return maps.val(sizes.$pagination-sizes, $keys...);
-}
-@function modalSizes($keys...) {
-  @return maps.val(sizes.$modal-sizes, $keys...);
-}
-@function toggleCheckSizes($keys...) {
-  @return maps.val(sizes.$toggleCheck-sizes, $keys...);
-}
-@function btnSizes($keys...) {
-  @return maps.val(sizes.$btn-sizes, $keys...);
-}
-@function radioSizes($keys...) {
-  @return maps.val(sizes.$radio-sizes, $keys...);
-}
-@function checkboxSizes($keys...) {
-  @return maps.val(sizes.$checkbox-sizes, $keys...);
-}
-@function carouselSizes($keys...) {
-  @return maps.val(sizes.$carousel-sizes, $keys...);
-}
 @function formsSizes($keys...) {
   @return maps.val(sizes.$forms-sizes, $keys...);
-}
-@function tableSizes($keys...) {
-  @return maps.val(sizes.$table-sizes, $keys...);
-}
-@function stagesSizes($keys...) {
-  @return maps.val(sizes.$stages-sizes, $keys...);
 }
 @function layoutSizes($keys...) {
   @return maps.val(sizes.$layout-sizes, $keys...);
 }
+@function lineHeight($keys...) {
+  @return maps.val(lineheights.$lineHeight, $keys...);
+}
+@function modalSizes($keys...) {
+  @return maps.val(sizes.$modal-sizes, $keys...);
+}
+@function noUiSizes($keys...) {
+  @return maps.val(sizes.$noUi-sizes, $keys...);
+}
+@function paginationSizes($keys...) {
+  @return maps.val(sizes.$pagination-sizes, $keys...);
+}
+@function popoverSizes($keys...) {
+  @return maps.val(sizes.$popover-sizes, $keys...);
+}
+@function progressSizes($keys...) {
+  @return maps.val(sizes.$progress-sizes, $keys...);
+}
+@function radioSizes($keys...) {
+  @return maps.val(sizes.$radio-sizes, $keys...);
+}
+@function textTransform($keys...) {
+  @return maps.val(fonts.$textTransform, $keys...);
+}
+@function toastSizes($keys...) {
+  @return maps.val(sizes.$toast-sizes, $keys...);
+}
+@function tooltipSizes($keys...) {
+  @return maps.val(sizes.$tooltip-sizes, $keys...);
+}
+@function stagesSizes($keys...) {
+  @return maps.val(sizes.$stages-sizes, $keys...);
+}
+@function tableSizes($keys...) {
+  @return maps.val(sizes.$table-sizes, $keys...);
+}
 @function tabsSizes($keys...) {
   @return maps.val(sizes.$tabs-sizes, $keys...);
 }
-@function alertsSizes($keys...) {
-  @return maps.val(sizes.$alert-sizes, $keys...);
+@function toggleCheckSizes($keys...) {
+  @return maps.val(sizes.$toggleCheck-sizes, $keys...);
 }
 @function zIndex($keys...) {
   @return maps.val(zindex.$zindex, $keys...);

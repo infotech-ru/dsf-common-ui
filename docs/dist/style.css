@@ -18174,10 +18174,6 @@ body[style^=padding-right] .modal-sidebar {
   width: 12px;
 }
 
-/* Functional styling;
- * These styles are required for noUiSlider to function.
- * You don't need to change these rules to apply your design.
- */
 .noUi-target,
 .noUi-target * {
   -webkit-touch-callout: none;
@@ -18216,23 +18212,15 @@ body[style^=padding-right] .modal-sidebar {
   right: 0;
   height: 100%;
   width: 100%;
-  -ms-transform-origin: 0 0;
-  -webkit-transform-origin: 0 0;
-  -webkit-transform-style: preserve-3d;
   transform-origin: 0 0;
   transform-style: flat;
 }
 
-/* Offset direction
- */
 .noUi-txt-dir-rtl.noUi-horizontal .noUi-origin {
   left: 0;
   right: auto;
 }
 
-/* Give origins 0 height/width so they don't interfere with clicking the
- * connect elements.
- */
 .noUi-vertical .noUi-origin {
   top: -100%;
   width: 0;
@@ -18255,7 +18243,6 @@ body[style^=padding-right] .modal-sidebar {
 
 .noUi-state-tap .noUi-connect,
 .noUi-state-tap .noUi-origin {
-  -webkit-transition: transform 0.3s;
   transition: transform 0.3s;
 }
 
@@ -18263,23 +18250,26 @@ body[style^=padding-right] .modal-sidebar {
   cursor: inherit !important;
 }
 
-/* Slider size and handle placement;
- */
 .noUi-horizontal {
-  height: 18px;
+  border-radius: 4px;
+  height: 24px;
+  padding-top: 9px;
+  padding-bottom: 9px;
 }
-
 .noUi-horizontal .noUi-handle {
-  width: 34px;
-  height: 28px;
-  right: -17px;
-  top: -6px;
+  height: 24px;
+  right: -16px;
+  top: -9px;
+  width: 32px;
+}
+.noUi-horizontal .noUi-base {
+  background-color: #dddddd;
+  border-radius: 4px;
 }
 
 .noUi-vertical {
   width: 18px;
 }
-
 .noUi-vertical .noUi-handle {
   width: 28px;
   height: 34px;
@@ -18292,26 +18282,19 @@ body[style^=padding-right] .modal-sidebar {
   right: auto;
 }
 
-/* Styling;
- * Giving the connect element a border radius causes issues with using transform: scale
- */
 .noUi-target {
-  background: #FAFAFA;
-  border-radius: 4px;
-  border: 1px solid #D3D3D3;
-  box-shadow: inset 0 1px 1px #F0F0F0, 0 3px 6px -5px #BBB;
+  background-color: transparent;
+  border: none;
 }
 
 .noUi-connects {
-  border-radius: 3px;
+  border-radius: 4px;
 }
 
 .noUi-connect {
-  background: #3FB8AF;
+  background: #4A8DC6;
 }
 
-/* Handles and cursors;
- */
 .noUi-draggable {
   cursor: ew-resize;
 }
@@ -18321,49 +18304,19 @@ body[style^=padding-right] .modal-sidebar {
 }
 
 .noUi-handle {
-  border: 1px solid #D9D9D9;
-  border-radius: 3px;
-  background: #FFF;
+  background: #ffffff;
+  border-radius: 100px;
+  border-color: #4A8DC6;
+  border-style: solid;
+  border-width: 2px;
+  box-shadow: 0 0.5px 4px 0 rgba(0, 0, 0, 0.12), 0 6px 13px 0 rgba(0, 0, 0, 0.12);
   cursor: default;
-  box-shadow: inset 0 0 1px #FFF, inset 0 1px 7px #EBEBEB, 0 3px 6px -3px #BBB;
 }
 
 .noUi-active {
   box-shadow: inset 0 0 1px #FFF, inset 0 1px 7px #DDD, 0 3px 6px -3px #BBB;
 }
 
-/* Handle stripes;
- */
-.noUi-handle:before,
-.noUi-handle:after {
-  content: "";
-  display: block;
-  position: absolute;
-  height: 14px;
-  width: 1px;
-  background: #E8E7E6;
-  left: 14px;
-  top: 6px;
-}
-
-.noUi-handle:after {
-  left: 17px;
-}
-
-.noUi-vertical .noUi-handle:before,
-.noUi-vertical .noUi-handle:after {
-  width: 14px;
-  height: 1px;
-  left: 6px;
-  top: 14px;
-}
-
-.noUi-vertical .noUi-handle:after {
-  top: 17px;
-}
-
-/* Disabled state;
- */
 [disabled] .noUi-connect {
   background: #B8B8B8;
 }
@@ -18374,12 +18327,8 @@ body[style^=padding-right] .modal-sidebar {
   cursor: not-allowed;
 }
 
-/* Base;
- *
- */
 .noUi-pips,
 .noUi-pips * {
-  -moz-box-sizing: border-box;
   box-sizing: border-box;
 }
 
@@ -18388,9 +18337,6 @@ body[style^=padding-right] .modal-sidebar {
   color: #999;
 }
 
-/* Values;
- *
- */
 .noUi-value {
   position: absolute;
   white-space: nowrap;
@@ -18402,9 +18348,6 @@ body[style^=padding-right] .modal-sidebar {
   font-size: 10px;
 }
 
-/* Markings;
- *
- */
 .noUi-marker {
   position: absolute;
   background: #CCC;
@@ -18418,9 +18361,6 @@ body[style^=padding-right] .modal-sidebar {
   background: #AAA;
 }
 
-/* Horizontal layout;
- *
- */
 .noUi-pips-horizontal {
   padding: 10px 0;
   height: 80px;
@@ -18430,11 +18370,9 @@ body[style^=padding-right] .modal-sidebar {
 }
 
 .noUi-value-horizontal {
-  -webkit-transform: translate(-50%, 50%);
   transform: translate(-50%, 50%);
 }
 .noUi-rtl .noUi-value-horizontal {
-  -webkit-transform: translate(50%, 50%);
   transform: translate(50%, 50%);
 }
 
@@ -18452,9 +18390,6 @@ body[style^=padding-right] .modal-sidebar {
   height: 15px;
 }
 
-/* Vertical layout;
- *
- */
 .noUi-pips-vertical {
   padding: 0 10px;
   height: 100%;
@@ -18463,12 +18398,10 @@ body[style^=padding-right] .modal-sidebar {
 }
 
 .noUi-value-vertical {
-  -webkit-transform: translate(0, -50%);
   transform: translate(0, -50%);
   padding-left: 25px;
 }
 .noUi-rtl .noUi-value-vertical {
-  -webkit-transform: translate(0, 50%);
   transform: translate(0, 50%);
 }
 
@@ -18499,28 +18432,24 @@ body[style^=padding-right] .modal-sidebar {
 }
 
 .noUi-horizontal .noUi-tooltip {
-  -webkit-transform: translate(-50%, 0);
   transform: translate(-50%, 0);
   left: 50%;
   bottom: 120%;
 }
 
 .noUi-vertical .noUi-tooltip {
-  -webkit-transform: translate(0, -50%);
   transform: translate(0, -50%);
   top: 50%;
   right: 120%;
 }
 
 .noUi-horizontal .noUi-origin > .noUi-tooltip {
-  -webkit-transform: translate(50%, 0);
   transform: translate(50%, 0);
   left: auto;
   bottom: 10px;
 }
 
 .noUi-vertical .noUi-origin > .noUi-tooltip {
-  -webkit-transform: translate(0, -18px);
   transform: translate(0, -18px);
   top: auto;
   right: 28px;
