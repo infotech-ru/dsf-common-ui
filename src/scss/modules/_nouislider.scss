@@ -325,8 +325,7 @@
     border-top-right-radius: fonts.rem(val.brandSizes(border-radius-base));
     display: flex;
     justify-content: space-between;
-    padding-left: fonts.rem(16);
-    padding-right: fonts.rem(16);
-    padding-bottom: #{calc((val.noUiSizes(handleHoriz_height) - val.noUiSizes(target_height)) * .5)}px;
-    margin-bottom: #{calc((val.noUiSizes(handleHoriz_height) - val.noUiSizes(target_height)) * -0.5)}px;
+    padding: fonts.rem(16);
+    padding-bottom: #{calc((val.noUiSizes(handleHoriz_height) - val.noUiSizes(target_height)) * .5 + 1)}px;
+    margin-bottom: #{calc((val.noUiSizes(handleHoriz_height) - val.noUiSizes(target_height)) * -0.5 - 1)}px; // корректировка скругления
 }

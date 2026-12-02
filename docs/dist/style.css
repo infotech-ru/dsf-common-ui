@@ -18464,10 +18464,9 @@ body[style^=padding-right] .modal-sidebar {
   border-top-right-radius: 0.25rem;
   display: flex;
   justify-content: space-between;
-  padding-left: 1rem;
-  padding-right: 1rem;
-  padding-bottom: 9px;
-  margin-bottom: -9px;
+  padding: 1rem;
+  padding-bottom: 10px;
+  margin-bottom: -10px;
 }
 
 /* =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=- */
