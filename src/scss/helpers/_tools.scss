@@ -1191,6 +1191,23 @@
   --borderRadiusBase: #{fonts.rem(val.brandSizes(border-radius-base__big))};
 }
 
+.borderTopLeftRadius-base{
+  border-top-left-radius: fonts.rem(val.brandSizes(border-radius-base));
+  --borderTopLeftRadiusBase: #{fonts.rem(val.brandSizes(border-radius-base))};
+}
+.borderTopRightRadius-base{
+  border-top-right-radius: fonts.rem(val.brandSizes(border-radius-base));
+  --borderTopRightRadiusBase: #{fonts.rem(val.brandSizes(border-radius-base))};
+}
+.borderBottomLeftRadius-base{
+  border-bottom-left-radius: fonts.rem(val.brandSizes(border-radius-base));
+  --borderBottomLeftRadiusBase: #{fonts.rem(val.brandSizes(border-radius-base))};
+}
+.borderBottomRightRadius-base{
+  border-bottom-right-radius: fonts.rem(val.brandSizes(border-radius-base));
+  --borderBottomRightRadiusBase: #{fonts.rem(val.brandSizes(border-radius-base))};
+}
+
 @each $name, $value in colors.$brand-namecolors {
   .svg-#{$name},
   .svg-#{$name}.svg--icon {
