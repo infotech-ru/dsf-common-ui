@@ -374,6 +374,18 @@ marginsizes {
   60: 0;
 }
 
+marginsizes {
+  -5: 0;
+}
+
+marginsizes {
+  -10: 0;
+}
+
+marginsizes {
+  -15: 0;
+}
+
 paddingsizes {
   0: 0;
 }

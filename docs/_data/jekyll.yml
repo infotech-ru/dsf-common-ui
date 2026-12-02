@@ -195,6 +195,12 @@ marginsizes:
   value: 0
 - name: 60
   value: 0
+- name: -5
+  value: 0
+- name: -10
+  value: 0
+- name: -15
+  value: 0
 
 paddingsizes:
 - name: 0
