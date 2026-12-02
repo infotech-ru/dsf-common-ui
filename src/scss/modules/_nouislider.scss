@@ -323,8 +323,8 @@
     border-bottom-width: 0;
     border-top-left-radius: fonts.rem(val.brandSizes(border-radius-base));
     border-top-right-radius: fonts.rem(val.brandSizes(border-radius-base));
-    display: flex;
-    justify-content: space-between;
+    // display: flex;
+    // justify-content: space-between;
     padding: fonts.rem(16);
     padding-bottom: #{calc((val.noUiSizes(handleHoriz_height) - val.noUiSizes(target_height)) * .5 + 1)}px;
     margin-bottom: #{calc((val.noUiSizes(handleHoriz_height) - val.noUiSizes(target_height)) * -0.5 - 1)}px; // корректировка скругления
