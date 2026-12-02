@@ -18458,17 +18458,16 @@ body[style^=padding-right] .modal-sidebar {
 .noUi-topBlock {
   border-color: #dddddd;
   border-style: solid;
-  border-top-width: 2px;
-  border-left-width: 2px;
-  border-right-width: 2px;
+  border-width: 2px;
+  border-bottom-width: 0;
   border-top-left-radius: 0.25rem;
   border-top-right-radius: 0.25rem;
   display: flex;
   justify-content: space-between;
   padding-left: 1rem;
   padding-right: 1rem;
-  padding-bottom: 0.625rem;
-  margin-bottom: -0.625rem;
+  padding-bottom: 9px;
+  margin-bottom: -9px;
 }
 
 /* =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=- */
