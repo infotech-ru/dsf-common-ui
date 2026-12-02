@@ -316,3 +316,18 @@
     top: auto;
     right: 28px;
 }
+.noUi-topBlock{
+    border-color: val.brandNoUi(target_bgc);
+    border-style: solid;
+    border-top-width: 2px;
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-left-radius: fonts.rem(val.brandSizes(border-radius-base));
+    border-top-right-radius: fonts.rem(val.brandSizes(border-radius-base));
+    display: flex;
+    justify-content: space-between;
+    padding-left: fonts.rem(16);
+    padding-right: fonts.rem(16);
+    padding-bottom: fonts.rem(10);
+    margin-bottom: fonts.rem(-10);
+}
