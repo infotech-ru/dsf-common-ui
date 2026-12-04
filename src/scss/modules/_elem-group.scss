@@ -403,7 +403,8 @@
   #{--formControl-borderwidth}: fonts.rem(val.formsSizes(formElem_borderSize));
   #{--formControl-borderRadius}: fonts.rem(val.formsSizes(formElem_borderRadius));
   @include varMixins.varControlLabel;
-  &__large{
+  &__large,
+  .form-group__large & {
     // #{--formControl-borderwidth}: fonts.rem(val.formsSizes(formElem_borderSize__lg));
     // #{--formControl-borderRadius}: fonts.rem(val.formsSizes(formElem_borderRadius__lg));
     @include varMixins.varFormControlLarge;
