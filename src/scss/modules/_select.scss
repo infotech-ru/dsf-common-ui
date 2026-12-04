@@ -56,7 +56,8 @@ select.selectpicker {
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
-    .form-group__large & {
+    .form-group__large &,
+    .inputGroup__large & {
       border-radius: var(--formControl-borderRadius, fonts.rem(val.formsSizes(formElem_borderRadius)));
       border-width: var(--formControl-borderwidth, fonts.rem(val.formsSizes(formElem_borderSize)));
       height: var(--formControl-height, #{fonts.rem(val.formsSizes(formElem_height))});
@@ -255,7 +256,8 @@ select.selectpicker {
       @at-root .bs3#{&} {
         // padding-right: inherit;
         padding-right: fonts.rem(calc(val.formsSizes(formControl_paddingX) + 5));
-        .form-group__large &{
+        .form-group__large &,
+        .inputGroup__large & {
           line-height: var(--formControl-lineHeight, #{fonts.rem(val.formsSizes(formElem_height) - (val.formsSizes(formElem_borderSize) * 2))});
         }
       }
@@ -290,7 +292,8 @@ select.selectpicker {
     height: #{val.brandSizes(caretSelect_size)}px;
     min-width: #{val.brandSizes(caretSelect_size)}px;
     width: #{val.brandSizes(caretSelect_size)}px;
-    .form-group__large & {
+    .form-group__large &,
+    .inputGroup__large & {
       top: #{val.brandSizes(caretSelect_size) * -.5}px;
     }
   }

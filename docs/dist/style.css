@@ -13467,7 +13467,7 @@ select.selectpicker {
   align-items: center;
   justify-content: space-between;
 }
-.form-group__large .bootstrap-select > .dropdown-toggle {
+.form-group__large .bootstrap-select > .dropdown-toggle, .inputGroup__large .bootstrap-select > .dropdown-toggle {
   border-radius: var(--formControl-borderRadius, 0.125rem);
   border-width: var(--formControl-borderwidth, 0.0625rem);
   height: var(--formControl-height, 1.75rem);
@@ -13613,7 +13613,7 @@ select.selectpicker {
 .bs3.bootstrap-select .dropdown-toggle .filter-option {
   padding-right: 0.75rem;
 }
-.form-group__large .bs3.bootstrap-select .dropdown-toggle .filter-option {
+.form-group__large .bs3.bootstrap-select .dropdown-toggle .filter-option, .inputGroup__large .bs3.bootstrap-select .dropdown-toggle .filter-option {
   line-height: var(--formControl-lineHeight, 1.625rem);
 }
 
@@ -13643,7 +13643,7 @@ select.selectpicker {
   min-width: 16px;
   width: 16px;
 }
-.form-group__large .bootstrap-select .bs-caret {
+.form-group__large .bootstrap-select .bs-caret, .inputGroup__large .bootstrap-select .bs-caret {
   top: -8px;
 }
 .open.bootstrap-select .caret,

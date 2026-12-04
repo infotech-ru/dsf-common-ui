@@ -12,8 +12,7 @@
 @use './../utilities/variables/var-colors' as colors;
 @use './../utilities/mixins/btn' as btnmixin;
 
-// depricated %btn
-%btn {
+%btn { // TODO: depricated %btn
     background-image: none;
     border-style: solid;
     border-color: transparent;
@@ -30,6 +29,7 @@
     padding: 0 #{val.btnSizes(btn_paddingX)}px;
     text-align: center;
     touch-action: manipulation;
+    text-decoration: none;
     vertical-align: middle;
     white-space: nowrap;
     user-select: none;
