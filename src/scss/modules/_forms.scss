@@ -144,7 +144,7 @@ output {
     > span{
         pointer-events: all;
     }
-    .inputGroup &{
+    .form-control-container &{
       .form-group &{
         .css-formFree & {
           top: 0;
@@ -163,10 +163,10 @@ output {
       .css-formFree & {
         background-color:var(--formsFree-controlLabelLarge-bg, var(--bg_color, val.brandForms(formControl-bgc)));
       }
-      .inputGroup &{
+      .form-control-container &{
         .form-group &{
           .css-formFree & {
-            top: fonts.rem((val.formsSizes(controlLabelActive_lh) - 2) * -1);
+            top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
           }
         }
       }

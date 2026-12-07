@@ -12759,7 +12759,7 @@ output {
 .control-label > span {
   pointer-events: all;
 }
-.css-formFree .form-group .inputGroup .control-label {
+.css-formFree .form-group .form-control-container .control-label {
   top: 0;
 }
 .control-label.active {
@@ -12775,8 +12775,8 @@ output {
 .css-formFree .control-label.active {
   background-color: var(--formsFree-controlLabelLarge-bg, var(--bg_color, #ffffff));
 }
-.css-formFree .form-group .inputGroup .control-label.active {
-  top: -0.625rem;
+.css-formFree .form-group .form-control-container .control-label.active {
+  top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
 }
 .control-label__large {
   --controlLabel-transition: font-size 0.2s ease-out;
