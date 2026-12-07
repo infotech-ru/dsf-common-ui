@@ -490,7 +490,7 @@
   .inputGroup__large & {
     .css-formFree & {
       #{--largeInputGroupControlLabelActive-top}: fonts.rem(varSizes.$paddingFromTop-active + val.formsSizes(controlLabelActive_lh));
-      #{--largeInputGroupControlActive-top}: 0;
+      #{--largeInputGroupControlActive-top}: fonts.rem(varSizes.$paddingFromTop-active);
     }
   }
   .form-group__large & {

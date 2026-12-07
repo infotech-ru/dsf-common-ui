@@ -12775,6 +12775,12 @@ output {
 .css-formFree .inputGroup > .control-label.active {
   top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
 }
+.css-formFree .formGroup__large .inputGroup > .control-label.active {
+  top: 0.4375rem;
+}
+.css-formFree .inputGroup__large > .control-label.active {
+  top: 1.1875rem;
+}
 .control-label__large {
   --controlLabel-transition: font-size 0.2s ease-out;
   --formsFree-controlLabelLarge-bg: transparent;
@@ -14526,7 +14532,7 @@ select.selectpicker {
 }
 .css-formFree .inputGroup__large .form-control-container {
   --largeInputGroupControlLabelActive-top: 1.1875rem;
-  --largeInputGroupControlActive-top: 0;
+  --largeInputGroupControlActive-top: 0.4375rem;
 }
 .css-formFree .form-group__large .form-control-container {
   --largeInputGroupControlLabelActive-top: var(--formsFree-controlLabelActive-top);
