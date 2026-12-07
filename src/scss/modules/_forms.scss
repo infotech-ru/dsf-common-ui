@@ -174,7 +174,7 @@ output {
         .css-formFree & {
           top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
         }
-        .formGroup__large &{
+        .form-group__large &{
           .css-formFree & {
             top: fonts.rem(varSizes.$paddingFromTop-active);
           }
