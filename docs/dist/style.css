@@ -14532,7 +14532,7 @@ select.selectpicker {
 }
 .css-formFree .inputGroup__large .form-control-container {
   --largeInputGroupControlLabelActive-top: 1.1875rem;
-  --largeInputGroupControlLabel-top: 0.4375rem;
+  --largeInputGroupControlLabel-top: 0.75rem;
 }
 .css-formFree .form-group__large .form-control-container {
   --largeInputGroupControlLabelActive-top: var(--formsFree-controlLabelActive-top);
