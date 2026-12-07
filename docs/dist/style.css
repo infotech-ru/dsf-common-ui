@@ -14426,8 +14426,6 @@ select.selectpicker {
   --formsFree-controlLabelActive-pr: calc(12px + 5px);
 }
 .inputGroup__large, .form-group__large .inputGroup {
-  --largeInputGroupControlLabelActive-top: var(--formsFree-controlLabelActive-top);
-  --largeInputGroupControlActive-top: 0;
   --formControl-borderRadius: 0.25rem;
   --formControl-borderwidth: 0.125rem;
   --formControl-fontSize: 0.9375rem;
@@ -14525,6 +14523,14 @@ select.selectpicker {
   padding-top: 0;
   --inputGroupControlLabel-top: 0;
   --inputGroupControlLabelActive-top: -0.6875rem;
+}
+.css-formFree .inputGroup__large .form-control-container {
+  --largeInputGroupControlLabelActive-top: 1.1875rem;
+  --largeInputGroupControlActive-top: 0;
+}
+.css-formFree .form-group__large .form-control-container {
+  --largeInputGroupControlLabelActive-top: var(--formsFree-controlLabelActive-top);
+  --largeInputGroupControlActive-top: 0;
 }
 .form-control-container .form-control {
   border-bottom-right-radius: 0;

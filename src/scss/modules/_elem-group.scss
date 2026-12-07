@@ -11,8 +11,8 @@
 @use './../utilities/mixins/transition' as transition;
 @use './../utilities/variables/var-baseValue' as baseValue;
 @use './../utilities/variables/var-mixins' as varMixins;
+@use './../utilities/variables/var-sizes' as varSizes;
 @use './buttons' as buttons;
-
 .btn-group{
   position: relative;
   // display: inline-block;
@@ -407,8 +407,6 @@
   .form-group__large & {
     // #{--formControl-borderwidth}: fonts.rem(val.formsSizes(formElem_borderSize__lg));
     // #{--formControl-borderRadius}: fonts.rem(val.formsSizes(formElem_borderRadius__lg));
-    #{--largeInputGroupControlLabelActive-top}: var(--formsFree-controlLabelActive-top);
-    #{--largeInputGroupControlActive-top}: 0;
     @include varMixins.varFormControlLarge;
     @include varMixins.varControlLabelLarge;
     @include varMixins.varFormGroupLarge;
@@ -487,6 +485,18 @@
       padding-top: 0;
       #{--inputGroupControlLabel-top}: 0;
       #{--inputGroupControlLabelActive-top}: fonts.rem(val.formsSizes(formElem_borderSize) - val.formsSizes(controlLabelActive_lh));
+    }
+  }
+  .inputGroup__large & {
+    .css-formFree & {
+      #{--largeInputGroupControlLabelActive-top}: fonts.rem(varSizes.$paddingFromTop-active + val.formsSizes(controlLabelActive_lh));
+      #{--largeInputGroupControlActive-top}: 0;
+    }
+  }
+  .form-group__large & {
+    .css-formFree & {
+      #{--largeInputGroupControlLabelActive-top}: var(--formsFree-controlLabelActive-top);
+      #{--largeInputGroupControlActive-top}: 0;
     }
   }
   .form-control {

@@ -178,7 +178,6 @@ output {
     }
     &__large{
         @include varMixins.varControlLabelLarge;
-
         // #{--formsFree-controlLabel-lineHeight}: fonts.rem(val.formsSizes(formElem_height__lg));
     }
     &__relative{
