@@ -407,12 +407,15 @@
   .form-group__large & {
     // #{--formControl-borderwidth}: fonts.rem(val.formsSizes(formElem_borderSize__lg));
     // #{--formControl-borderRadius}: fonts.rem(val.formsSizes(formElem_borderRadius__lg));
+    #{--inputGroupControlLabelActive-top}: var(--largeInputGroupControlLabelActive-top);
+    #{--inputGroupControlLabel-top}: var(--largeInputGroupControlActive-top);
     @include varMixins.varFormControlLarge;
     @include varMixins.varControlLabelLarge;
     @include varMixins.varFormGroupLarge;
   }
   .css-formFree & {
     align-items: stretch;
+    #{--inputGroupControlLabelActive-top}: fonts.rem(val.formsSizes(formElem_borderSize) - val.formsSizes(controlLabelActive_lh));
   }
   .form-group,
   .form-group__10 {
@@ -478,6 +481,8 @@
 .form-control-container {
   .css-formFree & {
     padding-top: fonts.rem(val.formsSizes(controlLabelActive_lh));
+    #{--inputGroupControlLabel-top}: 0;
+    #{--inputGroupControlLabelActive-top}: fonts.rem(val.formsSizes(formElem_borderSize) - val.formsSizes(controlLabelActive_lh));
   }
   .form-group &{
     .css-formFree & {

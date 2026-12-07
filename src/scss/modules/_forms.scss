@@ -117,7 +117,7 @@ output {
     padding-left: var(--controlLabel-pl, 0);
     padding-right: var(--controlLabel-pr, 0);
     text-overflow: ellipsis;
-    top: var(--controlLabel-top, auto);
+    top: var(--largeInputGroupControlLabel-top, var(--inputGroupControlLabel-top, var(--controlLabel-top, auto)));
     transform-origin: 0% 100%;
     transition: var(--controlLabel-transition, top .2s ease-out, font-size .2s ease-out);
     &:after {
@@ -144,13 +144,13 @@ output {
     > span{
         pointer-events: all;
     }
-    .form-control-container &{
-      .form-group &{
-        .css-formFree & {
-          top: 0;
-        }
-      }
-    }
+    // .form-control-container &{
+    //   .form-group &{
+    //     .css-formFree & {
+    //       top: 0;
+    //     }
+    //   }
+    // }
     &.active {
         font-size: var(--controlLabelActive-fontSize, fonts.rem(val.fontSizes(controlLabel)));
         left: var(--controlLabelActive-left, auto);
@@ -158,18 +158,18 @@ output {
         max-width: var(--controlLabelActive-maxwidth, none);
         padding-left: var(--controlLabelActive-pl, 0);
         padding-right: var(--controlLabelActive-pr, 0);
-        top: var(--controlLabelActive-top, auto);
+        top: var(--largeInputGroupControlLabelActive-top, var(--inputGroupControlLabelActive-top, var(--controlLabelActive-top, auto)));
         z-index: val.zIndex(controlLabel_active);
       .css-formFree & {
         background-color:var(--formsFree-controlLabelLarge-bg, var(--bg_color, val.brandForms(formControl-bgc)));
       }
-      .form-control-container &{
-        .form-group &{
-          .css-formFree & {
-            top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
-          }
-        }
-      }
+      // .form-control-container &{
+      //   .form-group &{
+      //     .css-formFree & {
+      //       top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
+      //     }
+      //   }
+      // }
       .inputGroup > &{
         .css-formFree & {
           top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));

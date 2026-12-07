@@ -12734,7 +12734,7 @@ output {
   padding-left: var(--controlLabel-pl, 0);
   padding-right: var(--controlLabel-pr, 0);
   text-overflow: ellipsis;
-  top: var(--controlLabel-top, auto);
+  top: var(--largeInputGroupControlLabel-top, var(--inputGroupControlLabel-top, var(--controlLabel-top, auto)));
   transform-origin: 0% 100%;
   transition: var(--controlLabel-transition, top 0.2s ease-out, font-size 0.2s ease-out);
 }
@@ -12759,9 +12759,6 @@ output {
 .control-label > span {
   pointer-events: all;
 }
-.css-formFree .form-group .form-control-container .control-label {
-  top: 0;
-}
 .control-label.active {
   font-size: var(--controlLabelActive-fontSize, 0.6875rem);
   left: var(--controlLabelActive-left, auto);
@@ -12769,14 +12766,11 @@ output {
   max-width: var(--controlLabelActive-maxwidth, none);
   padding-left: var(--controlLabelActive-pl, 0);
   padding-right: var(--controlLabelActive-pr, 0);
-  top: var(--controlLabelActive-top, auto);
+  top: var(--largeInputGroupControlLabelActive-top, var(--inputGroupControlLabelActive-top, var(--controlLabelActive-top, auto)));
   z-index: 1;
 }
 .css-formFree .control-label.active {
   background-color: var(--formsFree-controlLabelLarge-bg, var(--bg_color, #ffffff));
-}
-.css-formFree .form-group .form-control-container .control-label.active {
-  top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
 }
 .css-formFree .inputGroup > .control-label.active {
   top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
@@ -14432,6 +14426,8 @@ select.selectpicker {
   --formsFree-controlLabelActive-pr: calc(12px + 5px);
 }
 .inputGroup__large, .form-group__large .inputGroup {
+  --inputGroupControlLabelActive-top: var(--largeInputGroupControlLabelActive-top);
+  --inputGroupControlLabel-top: var(--largeInputGroupControlActive-top);
   --formControl-borderRadius: 0.25rem;
   --formControl-borderwidth: 0.125rem;
   --formControl-fontSize: 0.9375rem;
@@ -14462,6 +14458,7 @@ select.selectpicker {
 }
 .css-formFree .inputGroup {
   align-items: stretch;
+  --inputGroupControlLabelActive-top: -0.6875rem;
 }
 .inputGroup .form-group,
 .inputGroup .form-group__10 {
@@ -14523,6 +14520,8 @@ select.selectpicker {
 
 .css-formFree .form-control-container {
   padding-top: 0.75rem;
+  --inputGroupControlLabel-top: 0;
+  --inputGroupControlLabelActive-top: -0.6875rem;
 }
 .css-formFree .form-group .form-control-container {
   padding-top: 0;
