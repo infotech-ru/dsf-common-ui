@@ -14458,7 +14458,7 @@ select.selectpicker {
 }
 .css-formFree .inputGroup {
   align-items: stretch;
-  --inputGroupControlLabelActive-top: -0.6875rem;
+  --inputGroupControlLabelActive-top: 0.125rem;
 }
 .inputGroup .form-group,
 .inputGroup .form-group__10 {

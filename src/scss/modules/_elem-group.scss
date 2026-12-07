@@ -415,7 +415,7 @@
   }
   .css-formFree & {
     align-items: stretch;
-    #{--inputGroupControlLabelActive-top}: fonts.rem(val.formsSizes(formElem_borderSize) - val.formsSizes(controlLabelActive_lh));
+    #{--inputGroupControlLabelActive-top}: fonts.rem(val.formsSizes(formElem_borderSize) * 2);
   }
   .form-group,
   .form-group__10 {
