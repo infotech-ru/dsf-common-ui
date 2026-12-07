@@ -12778,6 +12778,9 @@ output {
 .css-formFree .form-group .form-control-container .control-label.active {
   top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
 }
+.css-formFree .inputGroup > .control-label.active {
+  top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
+}
 .control-label__large {
   --controlLabel-transition: font-size 0.2s ease-out;
   --formsFree-controlLabelLarge-bg: transparent;
@@ -14583,6 +14586,19 @@ select.selectpicker {
 }
 .css-formFree .form-control-container__border {
   padding-top: 0.75rem;
+}
+
+.control-label + .form-control-container .form-control {
+  border-left-width: var(--formControl-borderwidth);
+  border-top-left-radius: var(--formControl-borderRadius);
+  border-bottom-left-radius: var(--formControl-borderRadius);
+}
+.control-label + .form-control-container .bootstrap-select .btn {
+  border-right: 0px;
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  border-top-left-radius: var(--formControl-borderRadius);
+  border-bottom-left-radius: var(--formControl-borderRadius);
 }
 
 .inputGroup_prepend,

@@ -170,6 +170,11 @@ output {
           }
         }
       }
+      .inputGroup > &{
+        .css-formFree & {
+          top: calc(var(--formControl-borderwidth) - var(--formsFree-controlLabelActive-lineHeight));
+        }
+      }
     }
     &__large{
         @include varMixins.varControlLabelLarge;

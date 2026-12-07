@@ -554,6 +554,23 @@
   }
 }
 
+.control-label{
+  + .form-control-container {
+    .form-control {
+      border-left-width: var(--formControl-borderwidth);
+      border-top-left-radius: var(--formControl-borderRadius);
+      border-bottom-left-radius: var(--formControl-borderRadius);
+    }
+    .bootstrap-select .btn{
+      border-right: 0px;
+      border-bottom-right-radius: 0;
+      border-top-right-radius: 0;
+      border-top-left-radius: var(--formControl-borderRadius);
+      border-bottom-left-radius: var(--formControl-borderRadius);
+    }
+  }
+}
+
 .inputGroup_prepend,
 .inputGroup_append {
   display: flex;
