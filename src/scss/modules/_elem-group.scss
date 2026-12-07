@@ -570,7 +570,7 @@
 }
 
 .control-label{
-  + .form-control-container {
+  + .form-control-container:not(:first-child):not(:last-child){
     .form-control {
       border-left-width: var(--formControl-borderwidth);
       border-top-left-radius: var(--formControl-borderRadius);

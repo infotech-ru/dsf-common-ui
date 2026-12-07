@@ -14599,12 +14599,12 @@ select.selectpicker {
   padding-top: 0.75rem;
 }
 
-.control-label + .form-control-container .form-control {
+.control-label + .form-control-container:not(:first-child):not(:last-child) .form-control {
   border-left-width: var(--formControl-borderwidth);
   border-top-left-radius: var(--formControl-borderRadius);
   border-bottom-left-radius: var(--formControl-borderRadius);
 }
-.control-label + .form-control-container .bootstrap-select .btn {
+.control-label + .form-control-container:not(:first-child):not(:last-child) .bootstrap-select .btn {
   border-right: 0px;
   border-bottom-right-radius: 0;
   border-top-right-radius: 0;
