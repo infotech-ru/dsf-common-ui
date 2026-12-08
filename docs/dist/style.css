@@ -18832,8 +18832,6 @@ tbody.collapse.in {
 .iconModification .svg--icon svg {
   --limited-stroke-on: inherit;
   --limited-fill-on: inherit;
-  --limited-stroke-off: transparent;
-  --limited-fill-off: transparent;
 }
 .iconModification.svg--icon.active svg,
 .iconModification .svg--icon.active svg {

@@ -75,8 +75,8 @@ tbody.collapse.in { display: table-row-group; }
     svg{
       #{--limited-stroke-on}: inherit;
       #{--limited-fill-on}: inherit;
-      #{--limited-stroke-off}: transparent;
-      #{--limited-fill-off}: transparent;
+      // #{--limited-stroke-off}: transparent; //
+      // #{--limited-fill-off}: transparent;
     }
     &.active{
       svg{
