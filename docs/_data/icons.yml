@@ -20,14 +20,14 @@ pairs:
 
 # «Хвост» — правый блок с иконками-исключениями (notIconModification).
 tail:
+  - {name: bicolors-cart,   mods: "svg--icon__notIconModification"}
+  - {name: bicolors-plus,   mods: "svg--icon__notIconModification"}
+  - {name: bicolors-filter, mods: "svg--icon__notIconModification"}
+
+iconbtn:
   - {name: bicolors-cart,   mods: ""}
   - {name: bicolors-cart,   mods: "svg--icon__notIconModification"}
   - {name: bicolors-plus,   mods: ""}
   - {name: bicolors-plus,   mods: "svg--icon__notIconModification"}
   - {name: bicolors-filter, mods: ""}
-  - {name: bicolors-filter, mods: "svg--icon__notIconModification"}
-
-iconbtn:
-  - {name: bicolors-cart,   mods: "svg--icon__notIconModification"}
-  - {name: bicolors-plus,   mods: "svg--icon__notIconModification"}
   - {name: bicolors-filter, mods: "svg--icon__notIconModification"}
