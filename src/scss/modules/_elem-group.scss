@@ -421,14 +421,16 @@
     padding-top: 0;
   }
   >.form-control,
-  >.form-control-container,
   >.form-control-plaintext {
     position: relative; // For focus state's z-index
     flex: 1 1 auto;
     width: 1%;
     min-width: 0; // https://stackoverflow.com/questions/36247140/why-dont-flex-items-shrink-past-content-size
     margin-bottom: 0;
-
+  }
+  >.form-control,
+  >.form-control-container,
+  >.form-control-plaintext {
     +.form-control {
       margin-left: #{calc(val.formsSizes(formElem_borderSize) * -1)}px;
     }
@@ -477,6 +479,11 @@
 }
 
 .form-control-container {
+  position: relative; // For focus state's z-index
+  flex: 1 1 auto;
+  width: 1%;
+  min-width: 0; // https://stackoverflow.com/questions/36247140/why-dont-flex-items-shrink-past-content-size
+  margin-bottom: 0;
   .css-formFree & {
     padding-top: fonts.rem(val.formsSizes(controlLabelActive_lh));
   }

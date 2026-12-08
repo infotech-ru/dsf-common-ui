@@ -14470,7 +14470,6 @@ select.selectpicker {
   padding-top: 0;
 }
 .inputGroup > .form-control,
-.inputGroup > .form-control-container,
 .inputGroup > .form-control-plaintext {
   position: relative;
   flex: 1 1 auto;
@@ -14522,6 +14521,13 @@ select.selectpicker {
   transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15s;
 }
 
+.form-control-container {
+  position: relative;
+  flex: 1 1 auto;
+  width: 1%;
+  min-width: 0;
+  margin-bottom: 0;
+}
 .css-formFree .form-control-container {
   padding-top: 0.75rem;
 }
