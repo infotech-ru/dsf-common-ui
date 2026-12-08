@@ -9846,7 +9846,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #333333;
   --svg-icon-fill_blue: #333333;
   --svg-icon-stroke_blue: #333333;
-  --limited-stroke-off: #00000000;
 }
 .btn-default.disabled:hover, .btn-group__theme > .disabled[class*=btn]:hover, .disabled.btn:hover, .btn-default.disabled:focus-visible, .btn-group__theme > .disabled[class*=btn]:focus-visible, .disabled.btn:focus-visible, .btn-default.disabled:active, .btn-group__theme > .disabled[class*=btn]:active, .disabled.btn:active, .btn-default.disabled:active:focus, .btn-default.disabled.active, .btn-group__theme > .disabled.active[class*=btn], .disabled.active.btn, .btn-default.disabled.active:focus, .btn-default.disabled.focus, .btn-group__theme > .disabled.focus[class*=btn], .disabled.focus.btn, .btn-default[disabled]:hover, .btn-group__theme > [disabled][class*=btn]:hover, [disabled].btn:hover, .btn-default[disabled]:focus-visible, .btn-group__theme > [disabled][class*=btn]:focus-visible, [disabled].btn:focus-visible, .btn-default[disabled]:active, .btn-group__theme > [disabled][class*=btn]:active, [disabled].btn:active, .btn-default[disabled]:active:focus, .btn-default[disabled].active, .btn-group__theme > [disabled].active[class*=btn], [disabled].active.btn, .btn-default[disabled].active:focus, .btn-default[disabled].focus, .btn-group__theme > [disabled].focus[class*=btn], [disabled].focus.btn, fieldset[disabled] .btn-default:hover, fieldset[disabled] .btn-group__theme > [class*=btn]:hover, fieldset[disabled] .btn:hover, fieldset[disabled] .btn-default:focus-visible, fieldset[disabled] .btn-group__theme > [class*=btn]:focus-visible, fieldset[disabled] .btn:focus-visible, fieldset[disabled] .btn-default:active, fieldset[disabled] .btn-group__theme > [class*=btn]:active, fieldset[disabled] .btn:active, fieldset[disabled] .btn-default:active:focus, fieldset[disabled] .btn-default.active, fieldset[disabled] .btn-group__theme > .active[class*=btn], fieldset[disabled] .active.btn, fieldset[disabled] .btn-default.active:focus, fieldset[disabled] .btn-default.focus, fieldset[disabled] .btn-group__theme > .focus[class*=btn], fieldset[disabled] .focus.btn {
   background-color: #F5F5F5;
@@ -9860,7 +9859,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #333333;
   --svg-icon-fill_blue: #333333;
   --svg-icon-stroke_blue: #333333;
-  --limited-stroke-off: #00000000;
 }
 .btn-default .svg--icon svg, .btn-group__theme > [class*=btn] .svg--icon svg, .btn .svg--icon svg {
   fill: #333333;
@@ -9868,7 +9866,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #333333;
   --svg-icon-fill_blue: #333333;
   --svg-icon-stroke_blue: #333333;
-  --limited-stroke-off: #00000000;
 }
 
 .btn-primary, .btn-group__theme > [class*=btn].active {
@@ -9948,7 +9945,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-primary.disabled:hover, .btn-primary.disabled:focus-visible, .btn-primary.disabled:active, .btn-primary.disabled:active:focus, .btn-primary.disabled.active, .btn-group__theme > .disabled.active[class*=btn], .btn-primary.disabled.active:focus, .btn-primary.disabled.focus, .btn-primary[disabled]:hover, .btn-primary[disabled]:focus-visible, .btn-primary[disabled]:active, .btn-primary[disabled]:active:focus, .btn-primary[disabled].active, .btn-group__theme > [disabled].active[class*=btn], .btn-primary[disabled].active:focus, .btn-primary[disabled].focus, fieldset[disabled] .btn-primary:hover, fieldset[disabled] .btn-primary:focus-visible, fieldset[disabled] .btn-primary:active, fieldset[disabled] .btn-primary:active:focus, fieldset[disabled] .btn-primary.active, fieldset[disabled] .btn-group__theme > .active[class*=btn], fieldset[disabled] .btn-primary.active:focus, fieldset[disabled] .btn-primary.focus {
   background-color: #4A8DC6;
@@ -9962,7 +9958,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-primary .svg--icon svg, .btn-group__theme > [class*=btn].active .svg--icon svg {
   fill: #ffffff;
@@ -9970,7 +9965,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 
 .btn-success {
@@ -10050,7 +10044,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-success.disabled:hover, .btn-success.disabled:focus-visible, .btn-success.disabled:active, .btn-success.disabled:active:focus, .btn-success.disabled.active, .btn-success.disabled.active:focus, .btn-success.disabled.focus, .btn-success[disabled]:hover, .btn-success[disabled]:focus-visible, .btn-success[disabled]:active, .btn-success[disabled]:active:focus, .btn-success[disabled].active, .btn-success[disabled].active:focus, .btn-success[disabled].focus, fieldset[disabled] .btn-success:hover, fieldset[disabled] .btn-success:focus-visible, fieldset[disabled] .btn-success:active, fieldset[disabled] .btn-success:active:focus, fieldset[disabled] .btn-success.active, fieldset[disabled] .btn-success.active:focus, fieldset[disabled] .btn-success.focus {
   background-color: #69C26A;
@@ -10064,7 +10057,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-success .svg--icon svg {
   fill: #ffffff;
@@ -10072,7 +10064,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 
 .btn-danger {
@@ -10152,7 +10143,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-danger.disabled:hover, .btn-danger.disabled:focus-visible, .btn-danger.disabled:active, .btn-danger.disabled:active:focus, .btn-danger.disabled.active, .btn-danger.disabled.active:focus, .btn-danger.disabled.focus, .btn-danger[disabled]:hover, .btn-danger[disabled]:focus-visible, .btn-danger[disabled]:active, .btn-danger[disabled]:active:focus, .btn-danger[disabled].active, .btn-danger[disabled].active:focus, .btn-danger[disabled].focus, fieldset[disabled] .btn-danger:hover, fieldset[disabled] .btn-danger:focus-visible, fieldset[disabled] .btn-danger:active, fieldset[disabled] .btn-danger:active:focus, fieldset[disabled] .btn-danger.active, fieldset[disabled] .btn-danger.active:focus, fieldset[disabled] .btn-danger.focus {
   background-color: #D9534F;
@@ -10166,7 +10156,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-danger .svg--icon svg {
   fill: #ffffff;
@@ -10174,7 +10163,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 
 .btn-warning {
@@ -10254,7 +10242,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-warning.disabled:hover, .btn-warning.disabled:focus-visible, .btn-warning.disabled:active, .btn-warning.disabled:active:focus, .btn-warning.disabled.active, .btn-warning.disabled.active:focus, .btn-warning.disabled.focus, .btn-warning[disabled]:hover, .btn-warning[disabled]:focus-visible, .btn-warning[disabled]:active, .btn-warning[disabled]:active:focus, .btn-warning[disabled].active, .btn-warning[disabled].active:focus, .btn-warning[disabled].focus, fieldset[disabled] .btn-warning:hover, fieldset[disabled] .btn-warning:focus-visible, fieldset[disabled] .btn-warning:active, fieldset[disabled] .btn-warning:active:focus, fieldset[disabled] .btn-warning.active, fieldset[disabled] .btn-warning.active:focus, fieldset[disabled] .btn-warning.focus {
   background-color: #FFBD41;
@@ -10268,7 +10255,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-warning .svg--icon svg {
   fill: #ffffff;
@@ -10276,7 +10262,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-stroke: #ffffff;
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 
 .btn-link {
@@ -10356,7 +10341,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-fill_blue: #1E6393;
   --svg-icon-stroke_blue: #1E6393;
   fill: #1E6393;
-  --limited-stroke-off: #00000000;
 }
 .btn-link.disabled:hover, .btn-link.disabled:focus-visible, .btn-link[disabled]:hover, .btn-link[disabled]:focus-visible, .btn-link:active:focus:hover, .btn-link:active:focus:focus-visible, .btn-link:active:hover, .btn-link:active:focus-visible, fieldset[disabled] .btn-link:hover, fieldset[disabled] .btn-link:focus-visible {
   color: #4A8DC6;
@@ -10368,7 +10352,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-fill_blue: #4A8DC6;
   --svg-icon-stroke_blue: #4A8DC6;
   fill: #4A8DC6;
-  --limited-stroke-off: #00000000;
 }
 .btn-link .svg--icon svg {
   --svg-icon-fill: #4A8DC6;
@@ -10376,7 +10359,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-fill_blue: #4A8DC6;
   --svg-icon-stroke_blue: #4A8DC6;
   fill: #4A8DC6;
-  --limited-stroke-off: #00000000;
 }
 .btn-link__minimal {
   align-items: center;
@@ -10473,7 +10455,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-fill_blue: #333333;
   --svg-icon-stroke_blue: #333333;
   fill: #333333;
-  --limited-stroke-off: #00000000;
 }
 .btn-default__outline:hover .bicolors-filter,
 .btn-default__outline:hover .bicolors-filter__24vb, .btn-default__outline:focus-visible .bicolors-filter,
@@ -10500,7 +10481,6 @@ fieldset[disabled] .nav-btns .nav-link {
   --svg-icon-fill: #333333;
   --svg-icon-stroke: #333333;
   fill: #333333;
-  --limited-stroke-off: #00000000;
 }
 .btn-default__outline.disabled:hover .bicolors-filter,
 .btn-default__outline.disabled:hover .bicolors-filter__24vb, .btn-default__outline.disabled:focus-visible .bicolors-filter,
@@ -10536,7 +10516,6 @@ fieldset[disabled] .btn-default__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #333333;
   --svg-icon-stroke: #333333;
   fill: #333333;
-  --limited-stroke-off: #00000000;
 }
 .btn-default__outline .bicolors-filter,
 .btn-default__outline .bicolors-filter__24vb {
@@ -10617,7 +10596,6 @@ fieldset[disabled] .btn-default__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
   fill: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-primary__outline:hover .bicolors-filter,
 .btn-primary__outline:hover .bicolors-filter__24vb, .btn-primary__outline:focus-visible .bicolors-filter,
@@ -10644,7 +10622,6 @@ fieldset[disabled] .btn-default__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #4A8DC6;
   --svg-icon-stroke: #4A8DC6;
   fill: #4A8DC6;
-  --limited-stroke-off: #00000000;
 }
 .btn-primary__outline.disabled:hover .bicolors-filter,
 .btn-primary__outline.disabled:hover .bicolors-filter__24vb, .btn-primary__outline.disabled:focus-visible .bicolors-filter,
@@ -10680,7 +10657,6 @@ fieldset[disabled] .btn-primary__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #4A8DC6;
   --svg-icon-stroke: #4A8DC6;
   fill: #4A8DC6;
-  --limited-stroke-off: #00000000;
 }
 .btn-primary__outline .bicolors-filter,
 .btn-primary__outline .bicolors-filter__24vb {
@@ -10761,7 +10737,6 @@ fieldset[disabled] .btn-primary__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
   fill: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-success__outline:hover .bicolors-filter,
 .btn-success__outline:hover .bicolors-filter__24vb, .btn-success__outline:focus-visible .bicolors-filter,
@@ -10788,7 +10763,6 @@ fieldset[disabled] .btn-primary__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #467B46;
   --svg-icon-stroke: #467B46;
   fill: #467B46;
-  --limited-stroke-off: #00000000;
 }
 .btn-success__outline.disabled:hover .bicolors-filter,
 .btn-success__outline.disabled:hover .bicolors-filter__24vb, .btn-success__outline.disabled:focus-visible .bicolors-filter,
@@ -10824,7 +10798,6 @@ fieldset[disabled] .btn-success__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #467B46;
   --svg-icon-stroke: #467B46;
   fill: #467B46;
-  --limited-stroke-off: #00000000;
 }
 .btn-success__outline .bicolors-filter,
 .btn-success__outline .bicolors-filter__24vb {
@@ -10905,7 +10878,6 @@ fieldset[disabled] .btn-success__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
   fill: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-danger__outline:hover .bicolors-filter,
 .btn-danger__outline:hover .bicolors-filter__24vb, .btn-danger__outline:focus-visible .bicolors-filter,
@@ -10932,7 +10904,6 @@ fieldset[disabled] .btn-success__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #D9534F;
   --svg-icon-stroke: #D9534F;
   fill: #D9534F;
-  --limited-stroke-off: #00000000;
 }
 .btn-danger__outline.disabled:hover .bicolors-filter,
 .btn-danger__outline.disabled:hover .bicolors-filter__24vb, .btn-danger__outline.disabled:focus-visible .bicolors-filter,
@@ -10968,7 +10939,6 @@ fieldset[disabled] .btn-danger__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #D9534F;
   --svg-icon-stroke: #D9534F;
   fill: #D9534F;
-  --limited-stroke-off: #00000000;
 }
 .btn-danger__outline .bicolors-filter,
 .btn-danger__outline .bicolors-filter__24vb {
@@ -11049,7 +11019,6 @@ fieldset[disabled] .btn-danger__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill_blue: #ffffff;
   --svg-icon-stroke_blue: #ffffff;
   fill: #ffffff;
-  --limited-stroke-off: #00000000;
 }
 .btn-warning__outline:hover .bicolors-filter,
 .btn-warning__outline:hover .bicolors-filter__24vb, .btn-warning__outline:focus-visible .bicolors-filter,
@@ -11076,7 +11045,6 @@ fieldset[disabled] .btn-danger__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #B56C00;
   --svg-icon-stroke: #B56C00;
   fill: #B56C00;
-  --limited-stroke-off: #00000000;
 }
 .btn-warning__outline.disabled:hover .bicolors-filter,
 .btn-warning__outline.disabled:hover .bicolors-filter__24vb, .btn-warning__outline.disabled:focus-visible .bicolors-filter,
@@ -11112,7 +11080,6 @@ fieldset[disabled] .btn-warning__outline.focus .bicolors-filter__24vb {
   --svg-icon-fill: #B56C00;
   --svg-icon-stroke: #B56C00;
   fill: #B56C00;
-  --limited-stroke-off: #00000000;
 }
 .btn-warning__outline .bicolors-filter,
 .btn-warning__outline .bicolors-filter__24vb {
@@ -11183,7 +11150,6 @@ a.btn.disabled, fieldset[disabled] a.btn {
   --svg-icon-stroke_blue: var(--btnIcon_svgColor, #4A8DC6);
   --svg-icon-stroke: var(--btnIcon_svgColor, #4A8DC6);
   --btn_svg__hover: var(--btnIcon_svgColor, #4A8DC6);
-  --limited-stroke-off: #00000000;
   --svgIcon_height: 0.875rem;
 }
 .btn-icon .svg--icon__24vb {
@@ -11427,7 +11393,6 @@ input[type=button].btn-block {
   --svg-icon-fill_blue: #4A8DC6;
   --svg-icon-stroke_blue: #4A8DC6;
   --svg-icon-stroke: #4A8DC6;
-  --limited-stroke-off: #00000000;
 }
 .btn-download .svg--icon,
 .btn-download .svg--icon svg {

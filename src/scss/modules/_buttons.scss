@@ -157,7 +157,7 @@
                     #{--svg-icon-stroke}: val.brandBtn(#{$btn}_svg__hover);
                     #{--svg-icon-fill_blue}: val.brandBtn(#{$btn}_svg_blue__hover);
                     #{--svg-icon-stroke_blue}: val.brandBtn(#{$btn}_svg_blue__hover);
-                    #{--limited-stroke-off}: val.brandColors(_transparent);
+                    // #{--limited-stroke-off}: val.brandColors(_transparent);
                 }
             }
         }
@@ -194,7 +194,7 @@
                         #{--svg-icon-stroke}: val.brandBtn(#{$btn}_svg);
                         #{--svg-icon-fill_blue}: val.brandBtn(#{$btn}_svg_blue);
                         #{--svg-icon-stroke_blue}: val.brandBtn(#{$btn}_svg_blue);
-                        #{--limited-stroke-off}: val.brandColors(_transparent);
+                        // #{--limited-stroke-off}: val.brandColors(_transparent);
                     }
                 }
             }
@@ -207,7 +207,7 @@
                 #{--svg-icon-stroke}: val.brandBtn(#{$btn}_svg);
                 #{--svg-icon-fill_blue}: val.brandBtn(#{$btn}_svg_blue);
                 #{--svg-icon-stroke_blue}: val.brandBtn(#{$btn}_svg_blue);
-                #{--limited-stroke-off}: val.brandColors(_transparent);
+                // #{--limited-stroke-off}: val.brandColors(_transparent);
             }
         }
     }
@@ -259,7 +259,7 @@
                 #{--svg-icon-fill_blue}: val.brandPalette(linkHover_color);
                 #{--svg-icon-stroke_blue}: val.brandPalette(linkHover_color);
                 fill: val.brandPalette(linkHover_color);
-                #{--limited-stroke-off}: val.brandColors(_transparent);
+                // #{--limited-stroke-off}: val.brandColors(_transparent);
             }
         }
     }
@@ -282,7 +282,7 @@
                     #{--svg-icon-fill_blue}: val.brandPalette(link_color);
                     #{--svg-icon-stroke_blue}: val.brandPalette(link_color);
                     fill: val.brandPalette(link_color);
-                    #{--limited-stroke-off}: val.brandColors(_transparent);
+                    // #{--limited-stroke-off}: val.brandColors(_transparent);
                 }
             }
         }
@@ -295,7 +295,7 @@
             #{--svg-icon-fill_blue}: val.brandPalette(link_color);
             #{--svg-icon-stroke_blue}: val.brandPalette(link_color);
             fill: val.brandPalette(link_color);
-            #{--limited-stroke-off}: val.brandColors(_transparent);
+            // #{--limited-stroke-off}: val.brandColors(_transparent);
         }
     }
 
@@ -362,7 +362,7 @@
                 #{--svg-icon-fill_blue}: val.brandBtn(#{$btn}_color__outline__hover);
                 #{--svg-icon-stroke_blue}: val.brandBtn(#{$btn}_color__outline__hover);
                 fill: val.brandBtn(#{$btn}_color__outline__hover);
-                #{--limited-stroke-off}: val.brandColors(_transparent);
+                // #{--limited-stroke-off}: val.brandColors(_transparent);
             }
 
             .bicolors-filter,
@@ -396,7 +396,7 @@
                     #{--svg-icon-fill}: val.brandBtn(#{$btn}_color__outline);
                     #{--svg-icon-stroke}: val.brandBtn(#{$btn}_color__outline);
                     fill: val.brandBtn(#{$btn}_color__outline);
-                    #{--limited-stroke-off}: val.brandColors(_transparent);
+                    // #{--limited-stroke-off}: val.brandColors(_transparent);
                 }
 
                 .bicolors-filter,
@@ -416,7 +416,7 @@
             #{--svg-icon-fill}: val.brandBtn(#{$btn}_color__outline);
             #{--svg-icon-stroke}: val.brandBtn(#{$btn}_color__outline);
             fill: val.brandBtn(#{$btn}_color__outline);
-            #{--limited-stroke-off}: val.brandColors(_transparent);
+            // #{--limited-stroke-off}: val.brandColors(_transparent);
         }
 
         .bicolors-filter,
@@ -499,7 +499,7 @@ a.btn {
         #{--svg-icon-stroke_blue}: var(--btnIcon_svgColor, val.brandBtnIcon(btnIcon_svgColor));
         #{--svg-icon-stroke}: var(--btnIcon_svgColor, val.brandBtnIcon(btnIcon_svgColor));
         #{--btn_svg__hover}: var(--btnIcon_svgColor, val.brandBtnIcon(btnIcon_svgColor));
-        #{--limited-stroke-off}: val.brandColors(_transparent);
+        // #{--limited-stroke-off}: val.brandColors(_transparent);
 
         #{--svgIcon_height}: fonts.rem(val.btnSizes(btnIconSvg_height));
 
@@ -828,7 +828,7 @@ input[type="button"] {
         #{--svg-icon-fill_blue}: val.brandBtnIcon(btnIcon_svgColor);
         #{--svg-icon-stroke_blue}: val.brandBtnIcon(btnIcon_svgColor);
         #{--svg-icon-stroke}: val.brandBtnIcon(btnIcon_svgColor);
-        #{--limited-stroke-off}: val.brandColors(_transparent);
+        // #{--limited-stroke-off}: val.brandColors(_transparent);
 
         &,
         svg {
