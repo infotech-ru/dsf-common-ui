@@ -1,0 +1,32 @@
+<div class="ml-auto d-flex gap-5">
+  {%- for t in site.data.icons.iconbtn %}
+  <button class="btn-icon">
+    <span class="svg--icon{% if t.mods %} {{ t.mods }}{% endif %}">
+        <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ t.name }}"></use></svg>
+    </span>
+  </button>
+  <button class="btn-icon btn-icon__danger">
+    <span class="svg--icon{% if t.mods %} {{ t.mods }}{% endif %}">
+        <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ t.name }}"></use></svg>
+    </span>
+  </button>
+  <button class="btn-link">
+    <span class="svg--icon{% if t.mods %} {{ t.mods }}{% endif %}">
+        <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ t.name }}"></use></svg>
+    </span>
+    <span class="btn-text">Пример</span>
+  </button>
+  <button class="btn-succes__outline">
+    <span class="svg--icon{% if t.mods %} {{ t.mods }}{% endif %}">
+        <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ t.name }}"></use></svg>
+    </span>
+    <span class="btn-text">Пример</span>
+  </button>
+  <button class="btn-primary">
+    <span class="svg--icon{% if t.mods %} {{ t.mods }}{% endif %}">
+        <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ t.name }}"></use></svg>
+    </span>
+    <span class="btn-text">Пример</span>
+  </button>
+  {%- endfor %}
+</div>
