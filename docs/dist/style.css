@@ -18814,8 +18814,6 @@ tbody.collapse.in {
   --limited-reverse: var(--bg_color, #fff);
 }
 .iconModification.collapsed .svg--icon__notIconModification svg, .iconModification.active .svg--icon__notIconModification svg, .iconModification:active:focus .svg--icon__notIconModification svg, .iconModification.active:focus .svg--icon__notIconModification svg {
-  --limited-stroke-off: transparent;
-  --limited-fill-off: transparent;
   --limited-stroke-on: var(--svg-icon-stroke_blue);
   --limited-fill-on: var(--svg-icon-fill_blue);
   --limited-reverse: inherit;
