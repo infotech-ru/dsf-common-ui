@@ -103,8 +103,8 @@ tbody.collapse.in { display: table-row-group; }
       }
       &__notIconModification{ 
         svg{ 
-          // #{--limited-stroke-off}: transparent;
-          // #{--limited-fill-off}: transparent;
+          #{--limited-stroke-off}: inherit;
+          #{--limited-fill-off}: inherit;
           #{--limited-stroke-on}: var(--svg-icon-stroke_blue);
           #{--limited-fill-on}: var(--svg-icon-fill_blue);
           #{--limited-reverse}: inherit;
