@@ -1,0 +1,16 @@
+{%- if include.wrap -%}
+<div class="{{ include.wrapper_class }} mt-20">
+  {%- if include.title %}<h5 class="mb-10 mt-10">{{ include.title }}</h5>{% endif -%}
+{%- endif -%}
+
+  {% include icon-row.html %}
+  <div class="bg-light-green pt-10 pb-10">
+    <p>c 'bg-light-green'</p>
+    {% include icon-row.html %}
+    <p>'bg-light-green' и 'svg-danger'</p>
+    {% include icon-row.html danger=true %}
+  </div>
+
+{%- if include.wrap %}
+</div>
+{%- endif -%}

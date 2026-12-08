@@ -1,0 +1,10 @@
+{%- for pair in site.data.icons.pairs -%}
+<span class="svg--icon svg--icon__24vb{% if include.danger %} svg-danger{% endif %}">
+  <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ pair[0] }}"></use></svg>
+</span>
+{%- if pair[1] -%}
+<span class="svg--icon{% if include.danger %} svg-danger{% endif %}">
+  <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ pair[1] }}"></use></svg>
+</span>
+{%- endif -%}
+{%- endfor -%}

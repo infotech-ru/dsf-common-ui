@@ -1,0 +1,25 @@
+# Спрайт-иконки, отображаемые в демо.
+# Каждый элемент — пара [24vb-вариант, базовый вариант].
+# Если второго варианта нет (стрелка вниз) — одиночный элемент.
+pairs:
+  - [bicolors-favorite__24vb, bicolors-favorite]
+  - [bicolors-star__24vb, bicolors-star]
+  - [bicolors-questions__24vb, bicolors-questions]
+  - [bicolors-stamp_check__24vb, bicolors-stamp_check]
+  - [bicolors-cart__24vb, bicolors-cart]
+  - [bicolors-play__24vb, bicolors-play]
+  - [bicolors-play_1_5x__24vb, bicolors-play_1_5x]
+  - [bicolors-play_2x__24vb, bicolors-play_2x]
+  - [bicolors-play_next__24vb, bicolors-play_next]
+  - [bicolors-height_expand__24vb, bicolors-height_expand]
+  - [bicolors-height_collapse__24vb, bicolors-height_collapse]
+  - [bicolors-minus__24vb, bicolors-minus]
+  - [bicolors-plus__24vb, bicolors-plus]
+  - [bicolors-arrow_down__24vb]
+  - [bicolors-arrow_up__24vb, bicolors-arrow_up]
+
+# «Хвост» — правый блок с иконками-исключениями (notIconModification).
+tail:
+  - {name: bicolors-plus,   mods: "svg--icon__notIconModification svg-danger"}
+  - {name: bicolors-plus,   mods: "svg--icon__notIconModification"}
+  - {name: bicolors-filter, mods: ""}

@@ -1,0 +1,7 @@
+<div class="ml-auto">
+  {%- for t in site.data.icons.tail %}
+  <span class="svg--icon{% if t.mods %} {{ t.mods }}{% endif %}">
+    <svg width="24" height="24"><use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#{{ t.name }}"></use></svg>
+  </span>
+  {%- endfor %}
+</div>

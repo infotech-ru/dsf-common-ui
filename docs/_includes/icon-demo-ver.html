@@ -1,0 +1,17 @@
+{% comment %} _includes/icon-demo-ver.html {% endcomment %}
+<h5 class="mb-10">без 'iconModification_ver__{{ include.ver }}'</h5>
+<div class="d-flex gap-5 mb-10">
+  {% include icon-star-set.html %}
+</div>
+
+<h5 class="mb-10 mt-10">'iconModification_ver__{{ include.ver }}'</h5>
+<div class="iconModification iconModification_ver__{{ include.ver }} d-flex gap-5 mb-10">
+  {% include icon-star-set.html %}
+</div>
+
+<div class="iconModification iconModification_ver__{{ include.ver }} bg-light-green pt-10 pb-10">
+  <p>c 'bg-light-green'</p>
+  <div class="d-flex gap-5 mb-10">{% include icon-star-set.html %}</div>
+  <p>c 'bg-light-green' и 'svg-danger'</p>
+  <div class="d-flex gap-5 mb-10">{% include icon-star-set.html danger=true %}</div>
+</div>
