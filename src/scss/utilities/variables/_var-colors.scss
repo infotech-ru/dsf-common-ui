@@ -988,6 +988,15 @@ $brand-nav: map.merge((
   navCards-active_bgc:                    map.get($brand-colors, _light-blue2),
   navCards-active_color:                  map.get($brand-colors, _light-blue),
   navCards-active_svg:                    map.get($brand-colors, _light-blue),
+
+  navChips_borderColor:                   map.get($brand-colors, _light-blue3),
+  navChips_bgc:                           map.get($brand-colors, _transparent),
+  navChips_color:                         map.get($brand-colors, _light-blue),
+  navChips_svg:                           map.get($brand-colors, _light-blue),
+  navChips-active_borderColor:            map.get($brand-colors, _light-blue3),
+  navChips-active_bgc:                    map.get($brand-colors, _light-blue2),
+  navChips-active_color:                  map.get($brand-colors, _light-blue),
+  navChips-active_svg:                    map.get($brand-colors, _light-blue),
 ), emptymap.$brand-nav) !default;
 
 $brand-noUi: map.merge((

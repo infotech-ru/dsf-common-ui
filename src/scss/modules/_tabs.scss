@@ -11,7 +11,8 @@
 .nav-tabs,
 .nav-pills,
 .nav-btns,
-.nav-cards {
+.nav-cards,
+.nav-chips {
   display: flex;
   flex-wrap: wrap;
   list-style-type: none;
@@ -22,6 +23,7 @@
 .nav-btns {
   align-items: center;
 }
+.nav-chips,
 .nav-btns {
   gap: fonts.rem(5);
 }
@@ -337,6 +339,63 @@
     --svgIcon_width: auto;
     --svgIcon_height__24vb: #{fonts.rem(24)};
     --svgIcon_width__24vb: #{fonts.rem(24)};
+  }
+}
+
+.nav-chips > li > a,
+.nav-chips .nav-link {
+  align-items: center;
+  background-color: val.brandNav(navChips_bgc);
+  border-color: val.brandNav(navChips_borderColor);
+  border-style: solid;
+  border-width: 1px;
+  border-radius: fonts.rem(10);
+  color: val.brandNav(navChips_color);
+  display: inline-flex;
+  justify-content: center;
+  flex-direction: column;
+  font-size: fonts.rem(val.fontSizes(navChips));
+  font-weight: val.fontWeight(navChips);
+  gap: fonts.rem(8);
+  line-height: fonts.rem(val.lineHeight(navChips));
+  padding: fonts.rem(val.tabsSizes(navChips_paddingY)) fonts.rem(val.tabsSizes(navChips_paddingX));
+  position: relative;
+  min-height: fonts.rem(val.tabsSizes(navChips_heigth));
+  text-align: center;
+  transition: background-color 0.3s ease-in-out;
+  white-space: nowrap;
+  .svg--icon,
+  .svg--icon__24vb{
+    align-items: center;
+    display: inline-flex;
+    --svgIcon_height: #{fonts.rem(12)};
+    --svgIcon_width: #{fonts.rem(12)};
+    --svgIcon_height__24vb: #{fonts.rem(16)};
+    --svgIcon_width__24vb: #{fonts.rem(16)};
+    #{--svg-icon-fill}: val.brandNav(navChips_svg);
+    #{--svg-icon-fill_blue}: val.brandNav(navChips_svg);
+    #{--svg-icon-stroke_blue}: val.brandNav(navChips_svg);
+    #{--svg-icon-stroke}: val.brandNav(navChips_svg);
+    #{--limited-stroke-off}: val.brandColors(_transparent);
+    + span{
+      line-height: fonts.rem(val.lineHeight(navChips) + 4); // компенсация паддинга когда с иконкой
+    }
+  }
+}
+.nav-cards > li.active > a,
+.nav-cards > li > a.active,
+.nav-cards .nav-link.active,
+.nav-cards .active .nav-link {
+  background-color: val.brandNav(navChips-active_bgc);
+  border-color: val.brandNav(navChips-active_borderColor);
+  border-width: 1px;
+  color: val.brandNav(navChips-active_color);
+  .svg--icon{ 
+    #{--svg-icon-fill}: val.brandNav(navChips-active_svg);
+    #{--svg-icon-fill_blue}: val.brandNav(navChips-active_svg);
+    #{--svg-icon-stroke_blue}: val.brandNav(navChips-active_svg);
+    #{--svg-icon-stroke}: val.brandNav(navChips-active_svg);
+    #{--limited-stroke-off}: val.brandColors(_transparent);
   }
 }
 

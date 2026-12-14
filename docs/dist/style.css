@@ -9206,7 +9206,8 @@ input[type=checkbox][disabled] {
 .nav-tabs,
 .nav-pills,
 .nav-btns,
-.nav-cards {
+.nav-cards,
+.nav-chips {
   display: flex;
   flex-wrap: wrap;
   list-style-type: none;
@@ -9219,6 +9220,7 @@ input[type=checkbox][disabled] {
   align-items: center;
 }
 
+.nav-chips,
 .nav-btns {
   gap: 0.3125rem;
 }
@@ -9674,6 +9676,72 @@ fieldset[disabled] .nav-btns .nav-link {
   --svgIcon_width: auto;
   --svgIcon_height__24vb: 1.5rem;
   --svgIcon_width__24vb: 1.5rem;
+}
+
+.nav-chips > li > a,
+.nav-chips .nav-link {
+  align-items: center;
+  background-color: #00000000;
+  border-color: #B6D1E8;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 0.625rem;
+  color: #4A8DC6;
+  display: inline-flex;
+  justify-content: center;
+  flex-direction: column;
+  font-size: 0.75rem;
+  font-weight: 700;
+  gap: 0.5rem;
+  line-height: 0.875rem;
+  padding: 0.3125rem 0.4375rem;
+  position: relative;
+  min-height: 1.625rem;
+  text-align: center;
+  transition: background-color 0.3s ease-in-out;
+  white-space: nowrap;
+}
+.nav-chips > li > a .svg--icon,
+.nav-chips > li > a .svg--icon__24vb,
+.nav-chips .nav-link .svg--icon,
+.nav-chips .nav-link .svg--icon__24vb {
+  align-items: center;
+  display: inline-flex;
+  --svgIcon_height: 0.75rem;
+  --svgIcon_width: 0.75rem;
+  --svgIcon_height__24vb: 1rem;
+  --svgIcon_width__24vb: 1rem;
+  --svg-icon-fill: #4A8DC6;
+  --svg-icon-fill_blue: #4A8DC6;
+  --svg-icon-stroke_blue: #4A8DC6;
+  --svg-icon-stroke: #4A8DC6;
+  --limited-stroke-off: #00000000;
+}
+.nav-chips > li > a .svg--icon + span,
+.nav-chips > li > a .svg--icon__24vb + span,
+.nav-chips .nav-link .svg--icon + span,
+.nav-chips .nav-link .svg--icon__24vb + span {
+  line-height: 1.125rem;
+}
+
+.nav-cards > li.active > a,
+.nav-cards > li > a.active,
+.nav-cards .nav-link.active,
+.nav-cards .active .nav-link {
+  background-color: #E4EEF7;
+  border-color: #B6D1E8;
+  border-width: 1px;
+  color: #4A8DC6;
+}
+.nav-cards > li.active > a .svg--icon,
+.nav-cards > li > a.active .svg--icon,
+.nav-cards .nav-link.active .svg--icon,
+.nav-cards .active .nav-link .svg--icon {
+  --svg-icon-fill: #4A8DC6;
+  --svg-icon-fill_blue: #4A8DC6;
+  --svg-icon-stroke_blue: #4A8DC6;
+  --svg-icon-stroke: #4A8DC6;
+  --limited-stroke-off: #00000000;
 }
 
 .nav__vertical {
