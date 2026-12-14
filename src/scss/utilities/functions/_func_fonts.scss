@@ -7,6 +7,7 @@
 
 @use "sass:map";
 @use "sass:math";
+@use "sass:meta";
 @use "sass:list";
 @use "sass:string";
 @use './func_helpers-functions' as helpers;
@@ -59,8 +60,16 @@
 // ИСПОЛЬЗОВАНИЕ EM/REM ВМЕСТО PX
 // how use: font-size: rem(14)
 
-@function rem( $pixels, $context: 16 ) {
-  @return (math.div($pixels, $context) * 1rem);
+@function rem($pixels, $context: 16) {
+  @if $pixels == null or meta.type-of($pixels) != 'number' {
+    @warn "rem(): получено недопустимое значение `#{$pixels}`. Проверьте ключ карты.";
+    @return null;
+  }
+
+  @if math.is-unitless($pixels)  { $pixels:  $pixels  * 1px; }
+  @if math.is-unitless($context) { $context: $context * 1px; }
+
+  @return math.div($pixels, $context) * 1rem;
 }
 
 @function em($pixels, $context: baseValue.$browser-context) {
