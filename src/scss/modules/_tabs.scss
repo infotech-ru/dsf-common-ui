@@ -214,14 +214,14 @@
   border-top-color: val.brandNav(navTabs-active_borderColor);
   border-bottom-color: transparent;
   color: val.brandNav(navTabs-active_color);
-  &:hover,
-  &:focus,
-  &:active { 
-    background-color: val.brandNav(navTabs-active_bgc);
-    border-top-color: val.brandNav(navTabs-active_borderColor);
-    border-bottom-color: transparent;
-    color: val.brandNav(navTabs-active_color);
-  }
+  // &:hover,
+  // &:focus,
+  // &:active { 
+  //   background-color: val.brandNav(navTabs-active_bgc);
+  //   border-top-color: val.brandNav(navTabs-active_borderColor);
+  //   border-bottom-color: transparent;
+  //   color: val.brandNav(navTabs-active_color);
+  // }
 }
  
 .nav-pills > li.active > a,
