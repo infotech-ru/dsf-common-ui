@@ -89,13 +89,13 @@
   position: relative;
   text-decoration: none;
   white-space: nowrap;
-  &:hover,
-  &:focus,
-  &:active {
-    background-color: val.brandNav(navTabs_bgc);
-    border-color: val.brandNav(navTabs_borderColor);
-    color: val.brandNav(navTabs_color);
-  }
+  // &:hover,
+  // &:focus,
+  // &:active {
+  //   background-color: val.brandNav(navTabs_bgc);
+  //   border-color: val.brandNav(navTabs_borderColor);
+  //   color: val.brandNav(navTabs_color);
+  // }
 }
 
 .nav-pills > li > a,

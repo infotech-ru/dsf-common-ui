@@ -9292,14 +9292,6 @@ input[type=checkbox][disabled] {
   text-decoration: none;
   white-space: nowrap;
 }
-.nav-tabs > li > a:hover, .nav-tabs > li > a:focus, .nav-tabs > li > a:active,
-.nav-tabs .nav-link:hover,
-.nav-tabs .nav-link:focus,
-.nav-tabs .nav-link:active {
-  background-color: #dddddd;
-  border-color: #BABABA;
-  color: #777777;
-}
 
 .nav-pills > li > a,
 .nav-pills .nav-link {
