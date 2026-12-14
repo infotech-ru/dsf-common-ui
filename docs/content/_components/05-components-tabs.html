@@ -224,6 +224,83 @@ order: 5
             </div>
         </div>
     </div>
+
+    <h3>Вариант nav-chips</h3>
+    <a class="btn-link btn-link__minimal limited iconModification collapsed" data-toggle="collapse" href="#nav-chips" role="button" aria-expanded="false" aria-controls="nav-chips">
+        <span class="svg--icon svg--icon__24vb svg--icon__20 svg-primary">
+            <svg width="24" height="24">
+                <use xlink:href="/dsf-common-ui/dist/sprite.symbol.svg#bicolors-arrow_down__24vb"></use>
+            </svg>
+        </span>
+        <span class="btn-text">
+            <span class="block__show">Показать код</span>
+            <span class="block__hide">Скрыть код</span>
+        </span>
+    </a>
+
+    <div class="collapse" id="nav-chips">
+        {% highlight html %}
+        <ul class="nav-chips pt-10 pb-10" role="tablist">
+            <li class="nav-item active">
+                <a class="nav-link" href="#tab-1" role="tab" data-toggle="tab">Таб 1</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#tab-2" role="tab" data-toggle="tab">Таб 2</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#tab-3" role="tab" data-toggle="tab">Таб 3</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#tab-4" role="tab" data-toggle="tab">Таб 4</a>
+            </li>
+        </ul>
+        <div class="tab-content">
+            <div class="tab-pane active" role="tabpanel" id="tab-1">
+                Вкладка 1
+            </div>
+            <div class="tab-pane" role="tabpanel" id="tab-2">
+                Вкладка 2
+            </div>
+            <div class="tab-pane" role="tabpanel" id="tab-3">
+                Вкладка 3
+            </div>
+            <div class="tab-pane" role="tabpanel" id="tab-4">
+                Вкладка 4
+            </div>
+        </div>
+        {% endhighlight %}
+    </div>
+    <div class="bs-docs-example">
+        <ul class="nav-chips pt-10 pb-10" role="tablist">
+            <li class="nav-item active">
+                <a class="nav-link" href="#nav-chips-1" role="tab" data-toggle="tab">Таб 1</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#nav-chips-2" role="tab" data-toggle="tab">Таб 2</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#nav-chips-3" role="tab" data-toggle="tab">Таб 3</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#nav-chips-4" role="tab" data-toggle="tab">Таб 4</a>
+            </li>
+        </ul>
+        <div class="tab-content">
+            <div class="tab-pane active" role="tabpanel" id="nav-chips-1">
+                Вкладка 1
+            </div>
+            <div class="tab-pane" role="tabpanel" id="nav-chips-2">
+                Вкладка 2
+            </div>
+            <div class="tab-pane" role="tabpanel" id="nav-chips-3">
+                Вкладка 3
+            </div>
+            <div class="tab-pane" role="tabpanel" id="nav-chips-4">
+                Вкладка 4
+            </div>
+        </div>
+    </div>
+
     <h3>Вариант nav-cards с иконками и без</h3>
     <a class="btn-link btn-link__minimal limited iconModification collapsed" data-toggle="collapse" href="#nav-cards" role="button" aria-expanded="false" aria-controls="nav-cards">
         <span class="svg--icon svg--icon__24vb svg--icon__20 svg-primary">
