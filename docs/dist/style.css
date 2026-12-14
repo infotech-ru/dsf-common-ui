@@ -9685,7 +9685,7 @@ fieldset[disabled] .nav-btns .nav-link {
   border-color: #B6D1E8;
   border-style: solid;
   border-width: 1px;
-  border-radius: 0.625rem;
+  border-radius: 1rem;
   color: #4A8DC6;
   display: inline-flex;
   justify-content: center;
@@ -9724,19 +9724,19 @@ fieldset[disabled] .nav-btns .nav-link {
   line-height: 1.125rem;
 }
 
-.nav-cards > li.active > a,
-.nav-cards > li > a.active,
-.nav-cards .nav-link.active,
-.nav-cards .active .nav-link {
+.nav-chips > li.active > a,
+.nav-chips > li > a.active,
+.nav-chips .nav-link.active,
+.nav-chips .active .nav-link {
   background-color: #E4EEF7;
   border-color: #B6D1E8;
   border-width: 1px;
   color: #4A8DC6;
 }
-.nav-cards > li.active > a .svg--icon,
-.nav-cards > li > a.active .svg--icon,
-.nav-cards .nav-link.active .svg--icon,
-.nav-cards .active .nav-link .svg--icon {
+.nav-chips > li.active > a .svg--icon,
+.nav-chips > li > a.active .svg--icon,
+.nav-chips .nav-link.active .svg--icon,
+.nav-chips .active .nav-link .svg--icon {
   --svg-icon-fill: #4A8DC6;
   --svg-icon-fill_blue: #4A8DC6;
   --svg-icon-stroke_blue: #4A8DC6;

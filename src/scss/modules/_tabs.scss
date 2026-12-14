@@ -349,7 +349,7 @@
   border-color: val.brandNav(navChips_borderColor);
   border-style: solid;
   border-width: 1px;
-  border-radius: fonts.rem(10);
+  border-radius: fonts.rem(16);
   color: val.brandNav(navChips_color);
   display: inline-flex;
   justify-content: center;
@@ -382,10 +382,10 @@
     }
   }
 }
-.nav-cards > li.active > a,
-.nav-cards > li > a.active,
-.nav-cards .nav-link.active,
-.nav-cards .active .nav-link {
+.nav-chips > li.active > a,
+.nav-chips > li > a.active,
+.nav-chips .nav-link.active,
+.nav-chips .active .nav-link {
   background-color: val.brandNav(navChips-active_bgc);
   border-color: val.brandNav(navChips-active_borderColor);
   border-width: 1px;
