@@ -309,6 +309,7 @@ order: 4
     </div>
     
 <template id="copy-inputGroup">
+{% raw %}
 <?= Html::tag(
     'div', 
     $form->field($model, 'createdAtFrom', 
@@ -333,31 +334,34 @@ order: 4
         ->label(false),
     ['class' => 'inputGroup mb-10']
 )?>
+{% endraw %}
 </template>
 {% highlight html %}
-<div class="inputGroup mb-10">
-    <?= $form->field($model, 'createdAtFrom', 
-            ['options' => ['class' => 'form-control-container']])
-        ->widget(DatePicker::class,
-            [
-                'options' => [
-                    'class' => 'form-control form-control__placeholder', 
-                    'placeholder' => Yii::t('app', 'От')
-                ],
-            ])
-        ->label(Yii::t('app', 'Создано')) 
-    ?>
-    <?= $form->field($model, 'createdAtTo', 
-            ['options' => ['class' => 'form-control-container']])
-        ->widget(DatePicker::class,
-            [
-                'options' => [
-                    'class' => 'form-control form-control__placeholder', 
-                    'placeholder' => Yii::t('app', 'До')
-                ],
-            ])
-        ->label(false) 
-    ?>
+<div class="form-group">
+    <div class="inputGroup">
+        <?= $form->field($model, 'createdAtFrom', 
+                ['options' => ['class' => 'form-control-container']])
+            ->widget(DatePicker::class,
+                [
+                    'options' => [
+                        'class' => 'form-control form-control__placeholder', 
+                        'placeholder' => Yii::t('app', 'От')
+                    ],
+                ])
+            ->label(Yii::t('app', 'Создано')) 
+        ?>
+        <?= $form->field($model, 'createdAtTo', 
+                ['options' => ['class' => 'form-control-container']])
+            ->widget(DatePicker::class,
+                [
+                    'options' => [
+                        'class' => 'form-control form-control__placeholder', 
+                        'placeholder' => Yii::t('app', 'До')
+                    ],
+                ])
+            ->label(false) 
+        ?>
+    </div>
 </div>
 {% endhighlight %}
 </div>
