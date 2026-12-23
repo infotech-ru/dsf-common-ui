@@ -30,7 +30,7 @@ export function initCopyDataAttrToClipboardBtns() {
           const templateEl = document.getElementById(templateId);
           if (templateEl) {
             // text = templateEl.innerHTML; // или .textContent
-            text = templateEl.content.textContent;
+            text = templateEl.value ?? templateEl.textContent;
           } else {
             console.warn(`Template with id "${templateId}" not found`);
             showNotification("Шаблон не найден", { type: "danger" });

@@ -1452,8 +1452,9 @@ var DSFUI = (function (exports) {
           if (templateId) {
             var templateEl = document.getElementById(templateId);
             if (templateEl) {
+              var _templateEl$value;
               // text = templateEl.innerHTML; // или .textContent
-              text = templateEl.content.textContent;
+              text = (_templateEl$value = templateEl.value) !== null && _templateEl$value !== void 0 ? _templateEl$value : templateEl.textContent;
             } else {
               console.warn("Template with id \"".concat(templateId, "\" not found"));
               showNotification("Шаблон не найден", {
