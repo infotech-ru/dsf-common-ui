@@ -46,6 +46,8 @@
     }
   }
   &__right{
+    align-items: center;
+    display: flex;
     margin-left: auto;
     .mobile-view &{
       flex-wrap: wrap;

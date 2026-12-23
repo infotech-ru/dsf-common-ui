@@ -1433,7 +1433,7 @@ var DSFUI = (function (exports) {
       isListeningDocument = true;
       $("body").on("click", ".js-copy-to-clipboard", function (e) {
         var _e$target$dataset$cop, _e$target$dataset$cop2, _e$target$dataset$cop3, _e$target$dataset$cop4;
-        var modalElement = e.target.closest('.modal');
+        var modalElement = e.target.closest(".modal");
         var copySuccessMessageText = (_e$target$dataset$cop = e.target.dataset.copySuccessMessageText) !== null && _e$target$dataset$cop !== void 0 ? _e$target$dataset$cop : t("Скопировано"),
           copySuccessMessageType = (_e$target$dataset$cop2 = e.target.dataset.copySuccessMessageType) !== null && _e$target$dataset$cop2 !== void 0 ? _e$target$dataset$cop2 : "success",
           copyErrorMessageType = (_e$target$dataset$cop3 = e.target.dataset.copyErrorMessageType) !== null && _e$target$dataset$cop3 !== void 0 ? _e$target$dataset$cop3 : "danger",
@@ -1452,7 +1452,8 @@ var DSFUI = (function (exports) {
           if (templateId) {
             var templateEl = document.getElementById(templateId);
             if (templateEl) {
-              text = templateEl.innerHTML; // или .textContent
+              // text = templateEl.innerHTML; // или .textContent
+              text = templateEl.content.textContent;
             } else {
               console.warn("Template with id \"".concat(templateId, "\" not found"));
               showNotification("Шаблон не найден", {
@@ -1550,7 +1551,7 @@ var DSFUI = (function (exports) {
   function showNotification(message) {
     var _ref = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {},
       _ref$type = _ref.type,
-      type = _ref$type === void 0 ? 'success' : _ref$type;
+      type = _ref$type === void 0 ? "success" : _ref$type;
     if (typeof $.notify === "function") {
       $.notify({
         message: message
