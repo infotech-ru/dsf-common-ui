@@ -472,6 +472,9 @@ tbody tr {
   .tableHelpIcon_td &{ 
     position: absolute;
     right: #{val.tableSizes(table_paddingY)}px;
+    & + .collapseTdIcon_link {
+      right: #{calc(val.tableSizes(tableHelpIcon_size) * 2)}px;
+    }
   }
   svg{
     height: #{val.tableSizes(tableHelpIcon_size)}px;
@@ -661,6 +664,9 @@ tbody tr {
     // margin-top: #{calc(val.tableSizes(collapseTdIcon_size) * .5 * -1)}px;
     right: #{val.tableSizes(table_paddingX)}px;
     width: #{val.tableSizes(collapseTdIcon_size)}px;
+    & + .tableHelpIcon {
+      right: #{calc(val.tableSizes(tableHelpIcon_size) * 2)}px;
+    }
   }
   &_td{
     padding-right: #{calc(val.tableSizes(collapseTdIcon_size) + val.tableSizes(table_paddingY) * 1.5)}px;

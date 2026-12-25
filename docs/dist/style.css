@@ -15620,6 +15620,9 @@ tbody tr:nth-of-type(2n+1) th[class*=bg-] {
   position: absolute;
   right: 5px;
 }
+.tableHelpIcon_td .tableHelpIcon + .collapseTdIcon_link {
+  right: 16px;
+}
 .tableHelpIcon svg {
   height: 8px;
   width: 8px;
@@ -15788,6 +15791,9 @@ tbody tr:nth-of-type(2n+1) th[class*=bg-] {
   position: absolute;
   right: 6px;
   width: 14px;
+}
+.collapseTdIcon_link + .tableHelpIcon {
+  right: 16px;
 }
 .collapseTdIcon_td {
   padding-right: 21.5px;

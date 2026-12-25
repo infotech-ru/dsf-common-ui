@@ -1215,77 +1215,106 @@ var DSFUI = (function (exports) {
   }
 
   /**
-  * Функция для кастомной загрузки файлов с поддержкой динамически добавляемых элементов
-  *
-  * ИСПОЛЬЗОВАНИЕ: https://infotech-ru.github.io/dsf-common-ui/forms.html#upload
-  *
-  * <div class="js-customFileUploadItem">
-  *  <?= $form->field($model, 'file', ['options' => ['class' => 'd-none js-customFileUploadItem']])->fileInput(['class' => 'form-control js-customFileUploadInput', id="<?= $this->getId() ?>"])->label(false); ?>
-  *  <label class="btn-download btn-download__large w-100p" for="<?= $this->getId() ?>">
-  *    <span class="btn-download_inner">
-  *      <?= Icons::wrapper('bicolors-doc__24vb', ['class' => 'svg--icon svg--icon__h21']) ?>
-  *      <span class="btn-text"><?= Yii::t('app', 'Добавить файл') ?></span>
-  *    </span>
-  *  </label>
-  *    <div class="d-flex align-center gap-5 pt-5 pb-5 d-none js-fileUploadLabel">
-  *      <?= Icons::wrapper('bicolors-doc__24vb', ['class' => 'svg--icon svg--icon__20']) ?>
-  *    <div class="js-fileUploadLabelText"></div>
-  *  </div>
-  *  <div class="fz11 text-grey4 mt-10">
-  *    <?= Yii::t('app', 'Типы файлов *.pdf, *.doc, *.docx, *.jpg, *.jpeg, *.png, *.xls, *.xlsx, *.zip, *.rar, *.odd, *.txt. Макс. размер 80 Mb') ?>
-  *  </div>
-  *</div>
-  *
-  * Инициализация:
-  *
-  * // Простая инициализация со значениями по умолчанию
-  * CustomFileUpload();
-  *
-  * // Или с кастомными настройками
-  * const fileUpload = CustomFileUpload({
-  *   inputSelector: '.custom-file-input',
-  *   itemSelector: '.file-upload-item',
-  *   labelSelector: '.file-label',
-  *   labelTextSelector: '.file-name',
-  *   hideClass: 'is-hidden'
-  * });
-  *
-  * 3. Динамическое добавление элементов:
-  *
-  * // Элементы, добавленные после инициализации, будут работать автоматически
-  * const newElement = document.createElement('div');
-  * newElement.className = 'js-customFileUploadItem';
-  * newElement.innerHTML = `...`;
-  * document.body.appendChild(newElement);
-  *
-  * 4. Публичные методы (при использовании с options):
-  *
-  * fileUpload.addItem(element)    - ручное добавление обработчика к элементу
-  * fileUpload.destroy()           - удаление всех обработчиков
-  *
-  * КЛАССЫ ПО УМОЛЧАНИЮ:
-  * - .js-customFileUploadInput   - поле input type="file"
-  * - .js-customFileUploadItem    - контейнер элемента загрузки
-  * - .js-fileUploadLabel         - метка для отображения имени файла
-  * - .js-fileUploadLabelText     - текст внутри метки
-  * - .d-none                     - класс для скрытия элементов (по умолчанию)
-  */
+   * Функция для кастомной загрузки файлов с поддержкой динамически добавляемых элементов
+   *
+   * ИСПОЛЬЗОВАНИЕ: https://infotech-ru.github.io/dsf-common-ui/forms.html#upload
+   *
+   * <div class="js-customFileUploadItem">
+   *  <?= $form->field($model, 'file', ['options' => ['class' => 'd-none js-customFileUploadItem']])->fileInput(['class' => 'form-control js-customFileUploadInput', id="<?= $this->getId() ?>"])->label(false); ?>
+   *  <label class="btn-download btn-download__large w-100p" for="<?= $this->getId() ?>">
+   *    <span class="btn-download_inner">
+   *      <?= Icons::wrapper('bicolors-doc__24vb', ['class' => 'svg--icon svg--icon__h21']) ?>
+   *      <span class="btn-text"><?= Yii::t('app', 'Добавить файл') ?></span>
+   *    </span>
+   *  </label>
+   *    <div class="d-flex align-center gap-5 pt-5 pb-5 d-none js-fileUploadLabel">
+   *      <?= Icons::wrapper('bicolors-doc__24vb', ['class' => 'svg--icon svg--icon__20']) ?>
+   *    <div class="js-fileUploadLabelText"></div>
+   *  </div>
+   *  <div class="fz11 text-grey4 mt-10">
+   *    <?= Yii::t('app', 'Типы файлов *.pdf, *.doc, *.docx, *.jpg, *.jpeg, *.png, *.xls, *.xlsx, *.zip, *.rar, *.odd, *.txt. Макс. размер 80 Mb') ?>
+   *  </div>
+   *</div>
+   *
+   * Инициализация:
+   *
+   * // Простая инициализация со значениями по умолчанию
+   * CustomFileUpload();
+   *
+   * // Или с кастомными настройками
+   * const fileUpload = CustomFileUpload({
+   *   inputSelector: '.custom-file-input',
+   *   itemSelector: '.file-upload-item',
+   *   labelSelector: '.file-label',
+   *   labelTextSelector: '.file-name',
+   *   hideClass: 'is-hidden'
+   * });
+   *
+   * 3. Динамическое добавление элементов:
+   *
+   * // Элементы, добавленные после инициализации, будут работать автоматически
+   * const newElement = document.createElement('div');
+   * newElement.className = 'js-customFileUploadItem';
+   * newElement.innerHTML = `...`;
+   * document.body.appendChild(newElement);
+   *
+   * 4. Публичные методы (при использовании с options):
+   *
+   * fileUpload.addItem(element)    - ручное добавление обработчика к элементу
+   * fileUpload.destroy()           - удаление всех обработчиков
+   *
+   * КЛАССЫ ПО УМОЛЧАНИЮ:
+   * - .js-customFileUploadInput   - поле input type="file"
+   * - .js-customFileUploadItem    - контейнер элемента загрузки
+   * - .js-fileUploadLabel         - метка для отображения имени файла
+   * - .js-fileUploadLabelText     - текст внутри метки
+   * - .d-none                     - класс для скрытия элементов (по умолчанию)
+   */
 
+  function isFileAccepted(file, acceptAttr) {
+    if (!acceptAttr) return true;
+    var rules = acceptAttr.split(",").map(function (r) {
+      return r.trim().toLowerCase();
+    }).filter(Boolean);
+    if (rules.length === 0) return true;
+    var fileName = file.name.toLowerCase();
+    var fileMime = (file.type || "").toLowerCase();
+    return rules.some(function (rule) {
+      if (rule.startsWith(".")) {
+        return fileName.endsWith(rule);
+      }
+      if (rule.endsWith("/*")) {
+        return fileMime.startsWith(rule.slice(0, -1));
+      }
+      if (rule.includes("/")) {
+        return fileMime === rule;
+      }
+      return fileName.endsWith("." + rule);
+    });
+  }
   function CustomFileUpload() {
     var options = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : {};
     var _options$inputSelecto = options.inputSelector,
-      inputSelector = _options$inputSelecto === void 0 ? '.js-customFileUploadInput' : _options$inputSelecto,
+      inputSelector = _options$inputSelecto === void 0 ? ".js-customFileUploadInput" : _options$inputSelecto,
       _options$itemSelector = options.itemSelector,
-      itemSelector = _options$itemSelector === void 0 ? '.js-customFileUploadItem' : _options$itemSelector,
+      itemSelector = _options$itemSelector === void 0 ? ".js-customFileUploadItem" : _options$itemSelector,
       _options$labelSelecto = options.labelSelector,
-      labelSelector = _options$labelSelecto === void 0 ? '.js-fileUploadLabel' : _options$labelSelecto,
+      labelSelector = _options$labelSelecto === void 0 ? ".js-fileUploadLabel" : _options$labelSelecto,
       _options$labelTextSel = options.labelTextSelector,
-      labelTextSelector = _options$labelTextSel === void 0 ? '.js-fileUploadLabelText' : _options$labelTextSel,
+      labelTextSelector = _options$labelTextSel === void 0 ? ".js-fileUploadLabelText" : _options$labelTextSel,
       _options$container = options.container,
       container = _options$container === void 0 ? document.body : _options$container,
       _options$hideClass = options.hideClass,
-      hideClass = _options$hideClass === void 0 ? 'd-none' : _options$hideClass;
-    container.addEventListener('change', handleFileInputChange);
+      hideClass = _options$hideClass === void 0 ? "d-none" : _options$hideClass,
+      _options$invalidMessa = options.invalidMessage,
+      invalidMessage = _options$invalidMessa === void 0 ? "Недопустимый формат файла" : _options$invalidMessa,
+      _options$clearInvalid = options.clearInvalid,
+      clearInvalid = _options$clearInvalid === void 0 ? true : _options$clearInvalid,
+      _options$invalidClass = options.invalidClass,
+      invalidClass = _options$invalidClass === void 0 ? "svg-danger" : _options$invalidClass,
+      _options$invalidTextC = options.invalidTextClass,
+      invalidTextClass = _options$invalidTextC === void 0 ? "text-danger" : _options$invalidTextC;
+    container.addEventListener("change", handleFileInputChange);
     initializeExistingElements();
     function handleFileInputChange(event) {
       var input = event.target;
@@ -1301,15 +1330,24 @@ var DSFUI = (function (exports) {
       var file = input.files.item(0);
       var fileUploadLabel = item.querySelector(labelSelector);
       var fileUploadLabelText = item.querySelector(labelTextSelector);
+      var accept = input.getAttribute("accept");
+      var hasFile = !!(file && file.name);
+      var isInvalid = hasFile && !isFileAccepted(file, accept);
       if (fileUploadLabel) {
-        if (file && file.name) {
-          fileUploadLabel.classList.remove(hideClass);
-        } else {
-          fileUploadLabel.classList.add(hideClass);
-        }
+        fileUploadLabel.classList.toggle(hideClass, !hasFile);
+        fileUploadLabel.classList.toggle(invalidClass, isInvalid);
       }
       if (fileUploadLabelText) {
-        fileUploadLabelText.textContent = file && file.name ? file.name : fileUploadLabelText.textContent;
+        if (hasFile) {
+          fileUploadLabelText.textContent = isInvalid ? input.dataset.invalidFileMessage || invalidMessage : file.name;
+        } else {
+          fileUploadLabelText.textContent = "";
+        }
+        // красный текст только когда файл недопустим
+        fileUploadLabelText.classList.toggle(invalidTextClass, isInvalid);
+      }
+      if (isInvalid && clearInvalid) {
+        input.value = "";
       }
     }
     function initializeExistingElements() {
@@ -1332,17 +1370,17 @@ var DSFUI = (function (exports) {
       if (input.dataset.customFileUploadInitialized) {
         return;
       }
-      input.addEventListener('change', function (event) {
+      input.addEventListener("change", function (event) {
         var fieldUploadSelectorItem = event.target.closest(itemSelector);
         if (fieldUploadSelectorItem) {
           updateFileDisplay(fieldUploadSelectorItem, event.target);
         }
       });
-      input.dataset.customFileUploadInitialized = 'true';
+      input.dataset.customFileUploadInitialized = "true";
       updateFileDisplay(element, input);
     }
     function destroy() {
-      container.removeEventListener('change', handleFileInputChange);
+      container.removeEventListener("change", handleFileInputChange);
     }
     return {
       addItem: addItem,

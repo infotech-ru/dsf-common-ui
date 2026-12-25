@@ -1,4 +1,4 @@
- /**
+/**
  * Функция для кастомной загрузки файлов с поддержкой динамически добавляемых элементов
  *
  * ИСПОЛЬЗОВАНИЕ: https://infotech-ru.github.io/dsf-common-ui/forms.html#upload
@@ -55,96 +55,146 @@
  * - .d-none                     - класс для скрытия элементов (по умолчанию)
  */
 
+function isFileAccepted(file, acceptAttr) {
+  if (!acceptAttr) return true;
+
+  const rules = acceptAttr
+    .split(",")
+    .map((r) => r.trim().toLowerCase())
+    .filter(Boolean);
+
+  if (rules.length === 0) return true;
+
+  const fileName = file.name.toLowerCase();
+  const fileMime = (file.type || "").toLowerCase();
+
+  return rules.some((rule) => {
+    if (rule.startsWith(".")) {
+      return fileName.endsWith(rule);
+    }
+    if (rule.endsWith("/*")) {
+      return fileMime.startsWith(rule.slice(0, -1));
+    }
+    if (rule.includes("/")) {
+      return fileMime === rule;
+    }
+    return fileName.endsWith("." + rule);
+  });
+}
+
 export function CustomFileUpload(options = {}) {
-    const {
-        inputSelector = '.js-customFileUploadInput',
-        itemSelector = '.js-customFileUploadItem',
-        labelSelector = '.js-fileUploadLabel',
-        labelTextSelector = '.js-fileUploadLabelText',
-        container = document.body,
-        hideClass = 'd-none'
-    } = options;
+  const {
+    inputSelector = ".js-customFileUploadInput",
+    itemSelector = ".js-customFileUploadItem",
+    labelSelector = ".js-fileUploadLabel",
+    labelTextSelector = ".js-fileUploadLabelText",
+    container = document.body,
+    hideClass = "d-none",
+    invalidMessage = "Недопустимый формат файла",
+    clearInvalid = true,
+    invalidClass = "svg-danger",
+    invalidTextClass = "text-danger",
+  } = options;
 
-    container.addEventListener('change', handleFileInputChange);
+  container.addEventListener("change", handleFileInputChange);
 
-    initializeExistingElements();
+  initializeExistingElements();
 
-    function handleFileInputChange(event) {
-        const input = event.target;
-        if (!input.matches(inputSelector)) return;
+  function handleFileInputChange(event) {
+    const input = event.target;
+    if (!input.matches(inputSelector)) return;
 
-        const fieldUploadSelectorItem = input.closest(itemSelector);
-        if (!fieldUploadSelectorItem) {
-            console.warn(`No parent element with selector "${itemSelector}" found for input`);
-            return;
-        }
-
-        updateFileDisplay(fieldUploadSelectorItem, input);
+    const fieldUploadSelectorItem = input.closest(itemSelector);
+    if (!fieldUploadSelectorItem) {
+      console.warn(
+        `No parent element with selector "${itemSelector}" found for input`,
+      );
+      return;
     }
 
-    function updateFileDisplay(item, input) {
-        const file = input.files.item(0);
-        const fileUploadLabel = item.querySelector(labelSelector);
-        const fileUploadLabelText = item.querySelector(labelTextSelector);
+    updateFileDisplay(fieldUploadSelectorItem, input);
+  }
 
-        if (fileUploadLabel) {
-            if (file && file.name) {
-                fileUploadLabel.classList.remove(hideClass);
-            } else {
-                fileUploadLabel.classList.add(hideClass);
-            }
-        }
+  function updateFileDisplay(item, input) {
+    const file = input.files.item(0);
+    const fileUploadLabel = item.querySelector(labelSelector);
+    const fileUploadLabelText = item.querySelector(labelTextSelector);
+    const accept = input.getAttribute("accept");
 
-        if (fileUploadLabelText) {
-            fileUploadLabelText.textContent = file && file.name ? file.name : fileUploadLabelText.textContent;
-        }
+    const hasFile = !!(file && file.name);
+    const isInvalid = hasFile && !isFileAccepted(file, accept);
+
+    if (fileUploadLabel) {
+      fileUploadLabel.classList.toggle(hideClass, !hasFile);
+      fileUploadLabel.classList.toggle(invalidClass, isInvalid);
     }
 
-    function initializeExistingElements() {
-        const fieldUploadSelectorItems = document.querySelectorAll(itemSelector);
-
-        fieldUploadSelectorItems.forEach((item, index) => {
-            const input = item.querySelector(inputSelector);
-
-            if (!input) {
-                console.warn(`No input with selector "${inputSelector}" found in item ${index}`);
-                return;
-            }
-
-            updateFileDisplay(item, input);
-        });
+    if (fileUploadLabelText) {
+      if (hasFile) {
+        fileUploadLabelText.textContent = isInvalid
+          ? input.dataset.invalidFileMessage || invalidMessage
+          : file.name;
+      } else {
+        fileUploadLabelText.textContent = "";
+      }
+      // красный текст только когда файл недопустим
+      fileUploadLabelText.classList.toggle(invalidTextClass, isInvalid);
     }
 
-    function addItem(element) {
-        const input = element.querySelector(inputSelector);
+    if (isInvalid && clearInvalid) {
+      input.value = "";
+    }
+  }
 
-        if (!input) {
-            console.warn(`No input with selector "${inputSelector}" found in provided element`);
-            return;
-        }
+  function initializeExistingElements() {
+    const fieldUploadSelectorItems = document.querySelectorAll(itemSelector);
 
-        if (input.dataset.customFileUploadInitialized) {
-            return;
-        }
+    fieldUploadSelectorItems.forEach((item, index) => {
+      const input = item.querySelector(inputSelector);
 
-        input.addEventListener('change', function(event) {
-            const fieldUploadSelectorItem = event.target.closest(itemSelector);
-            if (fieldUploadSelectorItem) {
-                updateFileDisplay(fieldUploadSelectorItem, event.target);
-            }
-        });
+      if (!input) {
+        console.warn(
+          `No input with selector "${inputSelector}" found in item ${index}`,
+        );
+        return;
+      }
 
-        input.dataset.customFileUploadInitialized = 'true';
-        updateFileDisplay(element, input);
+      updateFileDisplay(item, input);
+    });
+  }
+
+  function addItem(element) {
+    const input = element.querySelector(inputSelector);
+
+    if (!input) {
+      console.warn(
+        `No input with selector "${inputSelector}" found in provided element`,
+      );
+      return;
     }
 
-    function destroy() {
-        container.removeEventListener('change', handleFileInputChange);
+    if (input.dataset.customFileUploadInitialized) {
+      return;
     }
 
-    return {
-        addItem,
-        destroy,
-        updateFileDisplay
-    };
+    input.addEventListener("change", function (event) {
+      const fieldUploadSelectorItem = event.target.closest(itemSelector);
+      if (fieldUploadSelectorItem) {
+        updateFileDisplay(fieldUploadSelectorItem, event.target);
+      }
+    });
+
+    input.dataset.customFileUploadInitialized = "true";
+    updateFileDisplay(element, input);
+  }
+
+  function destroy() {
+    container.removeEventListener("change", handleFileInputChange);
+  }
+
+  return {
+    addItem,
+    destroy,
+    updateFileDisplay,
+  };
 }
