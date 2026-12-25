@@ -665,7 +665,7 @@ tbody tr {
     right: #{val.tableSizes(table_paddingX)}px;
     width: #{val.tableSizes(collapseTdIcon_size)}px;
     & + .tableHelpIcon {
-      right: #{calc(val.tableSizes(tableHelpIcon_size) * 2)}px;
+      right: #{calc(val.tableSizes(tableHelpIcon_size) + val.tableSizes(collapseTdIcon_size))}px;
     }
   }
   &_td{
