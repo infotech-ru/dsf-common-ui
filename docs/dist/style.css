@@ -17472,8 +17472,9 @@ textarea.commentBlock_formControl__actionDown:hover, textarea.commentBlock_formC
 .modal-light-grey2 .note-modal-header {
   padding: 1.5rem 1.5rem 1rem;
 }
-.modal-light-grey2 .modal-header + .modal-body,
-.modal-light-grey2 .note-modal-header + .modal-body {
+.modal-light-grey2 .modal-header + .modal-body, .modal-light-grey2 .modal-header + div .modal-body,
+.modal-light-grey2 .note-modal-header + .modal-body,
+.modal-light-grey2 .note-modal-header + div .modal-body {
   padding-top: 0;
 }
 .modal-light-grey2 .modal-body {

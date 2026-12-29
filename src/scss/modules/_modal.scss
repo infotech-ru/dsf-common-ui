@@ -361,7 +361,8 @@
     .modal-header,
     .note-modal-header {
         padding: fonts.rem(val.modalSizes(modal-theme2_padding)) fonts.rem(val.modalSizes(modal-theme2_paddingX)) fonts.rem(val.modalSizes(modal-theme2_paddingY));
-        & + .modal-body {
+        & + .modal-body,
+        & + div .modal-body {
             padding-top: 0;
         }
     }
